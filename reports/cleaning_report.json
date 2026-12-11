@@ -1,0 +1,50 @@
+{
+    "focus": {
+        "original_rows": 1000,
+        "cleaned_rows": 1000,
+        "original_columns": 44,
+        "cleaned_columns": 43,
+        "empty_columns_removed": [
+            "ChargeClass",
+            "CommitmentDiscountName"
+        ],
+        "negative_billed_cost_records": 13,
+        "negative_effective_cost_records": 13,
+        "remaining_missing_values": {
+            "AvailabilityZone": 893,
+            "BillingAccountName": 7,
+            "CommitmentDiscountCategory": 996,
+            "CommitmentDiscountId": 996,
+            "CommitmentDiscountStatus": 996,
+            "CommitmentDiscountType": 996,
+            "ConsumedQuantity": 1,
+            "ConsumedUnit": 1,
+            "ContractedCost": 7,
+            "ContractedUnitPrice": 7,
+            "ListUnitPrice": 1,
+            "PricingCategory": 7,
+            "RegionId": 7,
+            "RegionName": 2,
+            "ResourceId": 75,
+            "ResourceName": 949,
+            "ResourceType": 791,
+            "SkuPriceId": 8,
+            "Tags": 289
+        }
+    },
+    "retail": {
+        "original_rows": 541909,
+        "cleaned_rows": 536641,
+        "duplicates_removed": 5268,
+        "missing_customer_ids": 135037,
+        "missing_descriptions": 1454,
+        "cancelled_invoice_records": 9251,
+        "negative_quantity_records": 10587,
+        "zero_or_negative_price_records": 2512,
+        "positive_sales_records": 524878,
+        "remaining_missing_values": {
+            "Description": 1454,
+            "CustomerID": 135037
+        }
+    }
+}
