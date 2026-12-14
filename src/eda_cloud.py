@@ -322,3 +322,118 @@ plt.close()
 
 print("Regional cost chart saved:", region_chart)
 
+
+# ==================================================
+# STEP 16: BILLING PERIOD TREND ANALYSIS
+# ==================================================
+
+print("\n====================================")
+print("BILLING PERIOD TREND ANALYSIS")
+print("====================================")
+
+# Check missing charge period dates
+
+missing_charge_dates = df["ChargePeriodStart"].isna().sum()
+
+print("\nMissing Charge Period Start Dates:", missing_charge_dates)
+
+# Create a separate DataFrame with valid charge dates
+
+trend_df = df.dropna(
+    subset=["ChargePeriodStart"]
+).copy()
+
+# Extract the date from the timestamp
+
+trend_df["ChargeDate"] = (
+    trend_df["ChargePeriodStart"].dt.date
+)
+
+# Group costs by charge date and currency
+
+daily_cost = (
+    trend_df.groupby(
+        ["ChargeDate", "BillingCurrency"],
+        as_index=False
+    )
+    .agg(
+        TotalBilledCost=("BilledCost", "sum"),
+        TotalEffectiveCost=("EffectiveCost", "sum"),
+        TotalRecords=("Id", "count")
+    )
+    .sort_values("ChargeDate")
+)
+
+print("\nDaily Cloud Cost Summary:")
+
+print(daily_cost.to_string(index=False))
+
+# Display the date range
+
+print("\nCharge Date Range:")
+print("Start Date:", trend_df["ChargeDate"].min())
+print("End Date:", trend_df["ChargeDate"].max())
+
+# ==================================================
+# STEP 17: DAILY CLOUD COST VISUALIZATION
+# ==================================================
+
+print("\nGenerating daily cloud cost charts...")
+
+# Create a separate chart for each billing currency
+
+for currency in daily_cost["BillingCurrency"].unique():
+
+    currency_data = daily_cost[
+        daily_cost["BillingCurrency"] == currency
+    ].copy()
+
+    plt.figure(figsize=(12, 6))
+
+    plt.plot(
+        currency_data["ChargeDate"],
+        currency_data["TotalBilledCost"],
+        marker="o",
+        label="Billed Cost"
+    )
+
+    plt.plot(
+        currency_data["ChargeDate"],
+        currency_data["TotalEffectiveCost"],
+        marker="o",
+        label="Effective Cost"
+    )
+
+    plt.title(
+        f"Daily Cloud Cost Trend ({currency})"
+    )
+
+    plt.xlabel("Charge Date")
+    plt.ylabel(f"Cost ({currency})")
+
+    plt.xticks(rotation=45)
+
+    plt.legend()
+
+    plt.grid(True, alpha=0.3)
+
+    plt.tight_layout()
+
+    currency_name = str(currency).lower().replace(" ", "_")
+
+    trend_chart = (
+        VISUALIZATION_DIR /
+        f"daily_cloud_cost_trend_{currency_name}.png"
+    )
+
+    plt.savefig(
+        trend_chart,
+        dpi=300,
+        bbox_inches="tight"
+    )
+
+    plt.show()
+
+    plt.close()
+
+    print("Daily trend chart saved:", trend_chart)
