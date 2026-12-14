@@ -223,3 +223,102 @@ plt.show()
 plt.close()
 
 print("Service chart saved:", service_chart)
+
+
+
+# ==================================================
+# STEP 14: REGIONAL CLOUD COST ANALYSIS
+# ==================================================
+
+print("\n====================================")
+print("CLOUD COST BY REGION")
+print("====================================")
+
+# Count records with missing region information
+
+missing_region_count = df["RegionName"].isna().sum()
+
+print("\nRecords with missing region:", missing_region_count)
+
+# Create a separate dataset containing known regions
+
+region_df = df.dropna(subset=["RegionName"]).copy()
+
+# Group cloud costs by provider and region
+
+region_cost = (
+    region_df.groupby(
+        ["ProviderName", "RegionName", "BillingCurrency"],
+        as_index=False
+    )
+    .agg(
+        TotalBilledCost=("BilledCost", "sum"),
+        TotalEffectiveCost=("EffectiveCost", "sum"),
+        TotalRecords=("Id", "count")
+    )
+    .sort_values(
+        by="TotalBilledCost",
+        ascending=False
+    )
+)
+
+print("\nRegional Cost Summary:")
+
+print(region_cost.to_string(index=False))
+
+
+# ==================================================
+# STEP 15: REGIONAL COST VISUALIZATION
+# ==================================================
+
+print("\nGenerating regional cost chart...")
+
+# Select the top 10 provider-region combinations
+
+top_regions = region_cost.head(10).copy()
+
+# Create readable labels
+
+top_regions["RegionLabel"] = (
+    top_regions["ProviderName"] + " - " +
+    top_regions["RegionName"]
+)
+
+plt.figure(figsize=(12, 7))
+
+bars = plt.barh(
+    top_regions["RegionLabel"],
+    top_regions["TotalBilledCost"]
+)
+
+plt.title("Top 10 Cloud Provider Regions by Billed Cost")
+plt.xlabel("Total Billed Cost (USD)")
+plt.ylabel("Cloud Provider and Region")
+
+# Display cost values beside the bars
+
+for bar in bars:
+
+    width = bar.get_width()
+
+    plt.text(
+        width,
+        bar.get_y() + bar.get_height() / 2,
+        f" ${width:.4f}",
+        va="center"
+    )
+
+plt.gca().invert_yaxis()
+
+plt.tight_layout()
+
+region_chart = VISUALIZATION_DIR / "cloud_cost_by_region.png"
+
+plt.savefig(region_chart, dpi=300, bbox_inches="tight")
+
+plt.show()
+
+plt.close()
+
+print("Regional cost chart saved:", region_chart)
+
