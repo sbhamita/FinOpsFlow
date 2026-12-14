@@ -647,6 +647,14 @@ if not negative_services.empty:
         )
 
     plt.gca().invert_yaxis()
+      # Add extra space on the left for negative value labels
+
+    ax = plt.gca()
+
+    ax.set_xlim(
+        negative_services["TotalNegativeBilledCost"].min() * 1.25,
+        0.05
+    )
 
     plt.tight_layout()
 
