@@ -1,0 +1,4 @@
+ProviderName,ServiceName,BillingCurrency,NegativeBilledRecords,NegativeEffectiveRecords,TotalNegativeBilledCost,TotalNegativeEffectiveCost,TotalAffectedRecords
+AWS,Amazon Elastic Compute Cloud,USD,1,1,-2.6137,-3.0,1
+Microsoft,Azure Machine Learning,USD,5,5,-0.1618975741,-0.1618975741,5
+Microsoft,Storage Accounts,USD,7,7,-7.372599999999999e-05,-7.372599999999999e-05,7

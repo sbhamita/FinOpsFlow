@@ -437,3 +437,271 @@ for currency in daily_cost["BillingCurrency"].unique():
     plt.close()
 
     print("Daily trend chart saved:", trend_chart)
+
+
+# ==================================================
+# STEP 18: NEGATIVE COST INVESTIGATION
+# ==================================================
+
+print("\n====================================")
+print("NEGATIVE CLOUD COST INVESTIGATION")
+print("====================================")
+
+# Identify records with negative billed or effective costs
+
+negative_cost_df = df[
+    (df["BilledCost"] < 0) |
+    (df["EffectiveCost"] < 0)
+].copy()
+
+# Count negative billed and effective cost records separately
+
+negative_billed_count = (
+    df["BilledCost"] < 0
+).sum()
+
+negative_effective_count = (
+    df["EffectiveCost"] < 0
+).sum()
+
+total_negative_records = len(negative_cost_df)
+
+print("\nTotal records with negative billed cost:",
+      negative_billed_count)
+
+print("Total records with negative effective cost:",
+      negative_effective_count)
+
+print("Total unique records with either negative cost:",
+      total_negative_records)
+
+# Calculate total negative billed and effective amounts
+
+total_negative_billed = df.loc[
+    df["BilledCost"] < 0,
+    "BilledCost"
+].sum()
+
+total_negative_effective = df.loc[
+    df["EffectiveCost"] < 0,
+    "EffectiveCost"
+].sum()
+
+print("\nTotal Negative Billed Cost:",
+      total_negative_billed)
+
+print("Total Negative Effective Cost:",
+      total_negative_effective)
+
+# ==================================================
+# STEP 19: NEGATIVE COST ANALYSIS BY PROVIDER
+# ==================================================
+
+print("\n====================================")
+print("NEGATIVE COST BY PROVIDER")
+print("====================================")
+
+negative_provider_summary = (
+    negative_cost_df.groupby(
+        ["ProviderName", "BillingCurrency"],
+        as_index=False
+    )
+    .agg(
+        NegativeBilledRecords=(
+            "BilledCost",
+            lambda values: (values < 0).sum()
+        ),
+        NegativeEffectiveRecords=(
+            "EffectiveCost",
+            lambda values: (values < 0).sum()
+        ),
+        TotalNegativeBilledCost=(
+            "BilledCost",
+            lambda values: values[values < 0].sum()
+        ),
+        TotalNegativeEffectiveCost=(
+            "EffectiveCost",
+            lambda values: values[values < 0].sum()
+        ),
+        TotalAffectedRecords=("Id", "count")
+    )
+    .sort_values(
+        by="TotalNegativeBilledCost",
+        ascending=True
+    )
+)
+
+print("\nNegative Cost Summary by Provider:")
+
+print(negative_provider_summary.to_string(index=False))
+
+# ==================================================
+# STEP 20: NEGATIVE COST ANALYSIS BY SERVICE
+# ==================================================
+
+print("\n====================================")
+print("NEGATIVE COST BY SERVICE")
+print("====================================")
+
+negative_service_summary = (
+    negative_cost_df.groupby(
+        ["ProviderName", "ServiceName", "BillingCurrency"],
+        as_index=False
+    )
+    .agg(
+        NegativeBilledRecords=(
+            "BilledCost",
+            lambda values: (values < 0).sum()
+        ),
+        NegativeEffectiveRecords=(
+            "EffectiveCost",
+            lambda values: (values < 0).sum()
+        ),
+        TotalNegativeBilledCost=(
+            "BilledCost",
+            lambda values: values[values < 0].sum()
+        ),
+        TotalNegativeEffectiveCost=(
+            "EffectiveCost",
+            lambda values: values[values < 0].sum()
+        ),
+        TotalAffectedRecords=("Id", "count")
+    )
+    .sort_values(
+        by="TotalNegativeBilledCost",
+        ascending=True
+    )
+)
+
+print("\nNegative Cost Summary by Service:")
+
+print(negative_service_summary.to_string(index=False))
+
+# ==================================================
+# STEP 21: DISPLAY NEGATIVE COST RECORD DETAILS
+# ==================================================
+
+print("\n====================================")
+print("NEGATIVE COST RECORD DETAILS")
+print("====================================")
+
+negative_columns = [
+    "Id",
+    "ProviderName",
+    "ServiceName",
+    "RegionName",
+    "ChargePeriodStart",
+    "BilledCost",
+    "EffectiveCost",
+    "BillingCurrency",
+    "HasNegativeCost"
+]
+
+print(
+    negative_cost_df[negative_columns]
+    .sort_values(by="ChargePeriodStart")
+    .to_string(index=False)
+)
+
+
+# ==================================================
+# STEP 22: NEGATIVE COST VISUALIZATION
+# ==================================================
+
+print("\nGenerating negative cost chart...")
+
+# Keep only services with negative billed cost totals
+
+negative_services = negative_service_summary[
+    negative_service_summary["TotalNegativeBilledCost"] < 0
+].copy()
+
+if not negative_services.empty:
+
+    negative_services["ServiceLabel"] = (
+        negative_services["ProviderName"] + " - " +
+        negative_services["ServiceName"]
+    )
+
+    plt.figure(figsize=(12, 7))
+
+    bars = plt.barh(
+        negative_services["ServiceLabel"],
+        negative_services["TotalNegativeBilledCost"]
+    )
+
+    plt.title("Negative Billed Cost by Cloud Service")
+    plt.xlabel("Negative Billed Cost (USD)")
+    plt.ylabel("Cloud Provider and Service")
+
+    for bar in bars:
+
+        width = bar.get_width()
+
+        plt.text(
+            width,
+            bar.get_y() + bar.get_height() / 2,
+            f" ${width:.4f}",
+            va="center",
+            ha="right"
+        )
+
+    plt.gca().invert_yaxis()
+
+    plt.tight_layout()
+
+    negative_chart = (
+        VISUALIZATION_DIR / "negative_cloud_cost_by_service.png"
+    )
+
+    plt.savefig(
+        negative_chart,
+        dpi=300,
+        bbox_inches="tight"
+    )
+
+    plt.show()
+
+    plt.close()
+
+    print("Negative cost chart saved:", negative_chart)
+
+else:
+
+    print("No negative billed cost services found.")
+
+# ==================================================
+# STEP 23: SAVE NEGATIVE COST REPORTS
+# ==================================================
+
+print("\nSaving negative cost reports...")
+
+REPORT_DIR = BASE_DIR / "reports"
+
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+# Save individual negative cost records
+
+negative_records_file = (
+    REPORT_DIR / "negative_cost_records.csv"
+)
+
+negative_cost_df.to_csv(
+    negative_records_file,
+    index=False
+)
+
+# Save negative cost summary by service
+
+negative_summary_file = (
+    REPORT_DIR / "negative_cost_summary.csv"
+)
+
+negative_service_summary.to_csv(
+    negative_summary_file,
+    index=False
+)
+
+print("Negative cost records saved:", negative_records_file)
+
+print("Negative cost summary saved:", negative_summary_file)
