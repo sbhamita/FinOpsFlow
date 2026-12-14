@@ -7,6 +7,7 @@
 
 import pandas as pd
 import numpy as np
+import matplotlib.pyplot as plt
 from pathlib import Path
 
 # Step 2: Define project directories
@@ -143,3 +144,82 @@ service_cost = (
 )
 
 print(service_cost.to_string(index=False))
+
+
+
+# ==================================================
+# STEP 12: CLOUD PROVIDER COST VISUALIZATION
+# ==================================================
+
+print("\nGenerating cloud provider cost chart...")
+
+plt.figure(figsize=(9, 5))
+
+plt.bar(
+    provider_cost["ProviderName"],
+    provider_cost["TotalBilledCost"]
+)
+
+plt.title("Cloud Cost by Provider")
+plt.xlabel("Cloud Provider")
+plt.ylabel("Total Billed Cost (USD)")
+
+plt.xticks(rotation=15)
+
+plt.tight_layout()
+
+provider_chart = VISUALIZATION_DIR / "cloud_cost_by_provider.png"
+
+plt.savefig(provider_chart, dpi=300, bbox_inches="tight")
+
+plt.show()
+
+plt.close()
+
+print("Provider chart saved:", provider_chart)
+
+
+# ==================================================
+# STEP 13: TOP 10 CLOUD SERVICES COST VISUALIZATION
+# ==================================================
+
+print("\nGenerating top 10 cloud services chart...")
+
+top_services = service_cost.head(10).copy()
+
+plt.figure(figsize=(12, 7))
+
+bars = plt.barh(
+    top_services["ServiceName"],
+    top_services["TotalBilledCost"]
+)
+
+plt.title("Top 10 Cloud Services by Billed Cost")
+plt.xlabel("Total Billed Cost (USD)")
+plt.ylabel("Cloud Service")
+
+# Display cost values beside each bar
+for bar in bars:
+
+    width = bar.get_width()
+
+    plt.text(
+        width,
+        bar.get_y() + bar.get_height() / 2,
+        f" ${width:.4f}",
+        va="center"
+    )
+
+plt.gca().invert_yaxis()
+
+plt.tight_layout()
+
+service_chart = VISUALIZATION_DIR / "top_10_cloud_services.png"
+
+plt.savefig(service_chart, dpi=300, bbox_inches="tight")
+
+plt.show()
+
+plt.close()
+
+print("Service chart saved:", service_chart)
