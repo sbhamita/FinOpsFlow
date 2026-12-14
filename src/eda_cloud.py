@@ -8,6 +8,7 @@
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+import json
 from pathlib import Path
 
 # Step 2: Define project directories
@@ -713,3 +714,212 @@ negative_service_summary.to_csv(
 print("Negative cost records saved:", negative_records_file)
 
 print("Negative cost summary saved:", negative_summary_file)
+
+
+
+# ==================================================
+# STEP 24: CONSOLIDATED CLOUD EDA REPORT
+# ==================================================
+
+print("\n====================================")
+print("GENERATING CLOUD EDA REPORT")
+print("====================================")
+
+# Create reports directory
+
+REPORT_DIR = BASE_DIR / "reports"
+
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+# Identify highest-cost provider
+
+top_provider = provider_cost.iloc[0]
+
+# Identify highest-cost service
+
+top_service = service_cost.iloc[0]
+
+# Identify highest-cost provider-region combination
+
+top_region = region_cost.iloc[0]
+
+# Identify highest daily billed cost
+
+highest_daily_cost = daily_cost.loc[
+    daily_cost["TotalBilledCost"].idxmax()
+]
+
+# Identify lowest daily billed cost
+
+lowest_daily_cost = daily_cost.loc[
+    daily_cost["TotalBilledCost"].idxmin()
+]
+
+# Build consolidated report
+
+cloud_eda_report = {
+
+    "dataset_information": {
+        "total_records": int(len(df)),
+        "total_columns": int(len(df.columns)),
+        "billing_currency": df["BillingCurrency"].unique().tolist(),
+        "billing_period_start": str(
+            df["BillingPeriodStart"].min()
+        ),
+        "billing_period_end": str(
+            df["BillingPeriodEnd"].max()
+        )
+    },
+
+    "overall_cost_analysis": {
+        "total_billed_cost": float(total_billed_cost),
+        "total_effective_cost": float(total_effective_cost)
+    },
+
+    "provider_analysis": {
+        "highest_cost_provider": str(
+            top_provider["ProviderName"]
+        ),
+        "highest_provider_billed_cost": float(
+            top_provider["TotalBilledCost"]
+        )
+    },
+
+    "service_analysis": {
+        "highest_cost_service": str(
+            top_service["ServiceName"]
+        ),
+        "highest_service_billed_cost": float(
+            top_service["TotalBilledCost"]
+        )
+    },
+
+    "regional_analysis": {
+        "highest_cost_region": str(
+            top_region["RegionName"]
+        ),
+        "highest_region_provider": str(
+            top_region["ProviderName"]
+        ),
+        "highest_region_billed_cost": float(
+            top_region["TotalBilledCost"]
+        ),
+        "missing_region_records": int(
+            missing_region_count
+        )
+    },
+
+    "daily_cost_analysis": {
+        "start_date": str(
+            daily_cost["ChargeDate"].min()
+        ),
+        "end_date": str(
+            daily_cost["ChargeDate"].max()
+        ),
+        "highest_daily_billed_cost": float(
+            highest_daily_cost["TotalBilledCost"]
+        ),
+        "highest_cost_date": str(
+            highest_daily_cost["ChargeDate"]
+        ),
+        "lowest_daily_billed_cost": float(
+            lowest_daily_cost["TotalBilledCost"]
+        ),
+        "lowest_cost_date": str(
+            lowest_daily_cost["ChargeDate"]
+        )
+    },
+
+    "negative_cost_analysis": {
+        "negative_billed_records": int(
+            negative_billed_count
+        ),
+        "negative_effective_records": int(
+            negative_effective_count
+        ),
+        "unique_negative_records": int(
+            total_negative_records
+        ),
+        "total_negative_billed_cost": float(
+            total_negative_billed
+        ),
+        "total_negative_effective_cost": float(
+            total_negative_effective
+        )
+    }
+}
+
+# Save report as JSON
+
+eda_report_file = REPORT_DIR / "cloud_eda_report.json"
+
+with open(
+    eda_report_file,
+    "w",
+    encoding="utf-8"
+) as file:
+
+    json.dump(
+        cloud_eda_report,
+        file,
+        indent=4
+    )
+
+print("\nCloud EDA report saved:", eda_report_file)
+
+
+# ==================================================
+# STEP 25: EXPORT EDA SUMMARY TABLES
+# ==================================================
+
+print("\nExporting EDA summary tables...")
+
+provider_cost.to_csv(
+    REPORT_DIR / "provider_cost_summary.csv",
+    index=False
+)
+
+service_cost.to_csv(
+    REPORT_DIR / "service_cost_summary.csv",
+    index=False
+)
+
+region_cost.to_csv(
+    REPORT_DIR / "region_cost_summary.csv",
+    index=False
+)
+
+daily_cost.to_csv(
+    REPORT_DIR / "daily_cost_summary.csv",
+    index=False
+)
+
+print("Provider summary exported.")
+print("Service summary exported.")
+print("Region summary exported.")
+print("Daily cost summary exported.")
+
+
+# ==================================================
+# STEP 26: CLOUD EDA COMPLETION
+# ==================================================
+
+print("\n====================================")
+print("CLOUD EDA IMPLEMENTATION COMPLETED")
+print("====================================")
+
+print("\nTotal Billed Cost:", total_billed_cost)
+
+print("Highest Cost Provider:",
+      top_provider["ProviderName"])
+
+print("Highest Cost Service:",
+      top_service["ServiceName"])
+
+print("Highest Cost Region:",
+      top_region["RegionName"])
+
+print("Negative Cost Records:",
+      total_negative_records)
+
+print("\nAll Cloud EDA reports and summaries saved successfully!")

@@ -1,0 +1,44 @@
+{
+    "dataset_information": {
+        "total_records": 1000,
+        "total_columns": 43,
+        "billing_currency": [
+            "USD"
+        ],
+        "billing_period_start": "2024-09-01 00:00:00+00:00",
+        "billing_period_end": "2024-11-01 00:00:00+00:00"
+    },
+    "overall_cost_analysis": {
+        "total_billed_cost": 20.520226728989996,
+        "total_effective_cost": 14.976514185860001
+    },
+    "provider_analysis": {
+        "highest_cost_provider": "AWS",
+        "highest_provider_billed_cost": 18.0066386184
+    },
+    "service_analysis": {
+        "highest_cost_service": "Amazon Elastic Compute Cloud",
+        "highest_service_billed_cost": 16.0416930505
+    },
+    "regional_analysis": {
+        "highest_cost_region": "US East (N. Virginia)",
+        "highest_region_provider": "AWS",
+        "highest_region_billed_cost": 13.759144537000001,
+        "missing_region_records": 2
+    },
+    "daily_cost_analysis": {
+        "start_date": "2024-09-01",
+        "end_date": "2024-09-30",
+        "highest_daily_billed_cost": 2.2879143997,
+        "highest_cost_date": "2024-09-18",
+        "lowest_daily_billed_cost": -0.08746750847,
+        "lowest_cost_date": "2024-09-03"
+    },
+    "negative_cost_analysis": {
+        "negative_billed_records": 13,
+        "negative_effective_records": 13,
+        "unique_negative_records": 13,
+        "total_negative_billed_cost": -2.7756713001000004,
+        "total_negative_effective_cost": -3.1619713001000003
+    }
+}

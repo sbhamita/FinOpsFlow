@@ -1,0 +1,32 @@
+ProviderName,RegionName,BillingCurrency,TotalBilledCost,TotalEffectiveCost,TotalRecords
+AWS,US East (N. Virginia),USD,13.759144537000001,13.0,233
+Microsoft,East US,USD,2.12769447814,2.12769447814,32
+AWS,US West (Oregon),USD,1.8342527628,0.0,322
+AWS,EU (London),USD,0.6831679052,0.0,13
+AWS,Asia Pacific (Mumbai),USD,0.43977649450000006,0.0,22
+AWS,US East (Ohio),USD,0.42009496469999996,0.0,30
+Oracle,us-sanjose-1,USD,0.29707392473,0.0,6
+AWS,EU (Frankfurt),USD,0.2709111528,0.0,32
+Oracle,us-phoenix-1,USD,0.24,0.0,1
+AWS,Asia Pacific (Tokyo),USD,0.07628653399999999,0.0,22
+AWS,Africa (Cape Town),USD,0.0486554581,0.0,4
+AWS,Asia Pacific (Singapore),USD,0.0393359531,0.0,8
+AWS,US West (N. California),USD,0.0303320487,0.0,7
+AWS,EU (Ireland),USD,0.0230831664,0.0,5
+AWS,Europe,USD,0.0120712144,0.0,3
+AWS,Asia Pacific (Sydney),USD,0.010574951099999999,0.0,6
+AWS,South America (Sao Paulo),USD,0.0068,0.0,5
+AWS,Asia Pacific (Seoul),USD,0.0050016,0.0,3
+AWS,EU (Paris),USD,0.005,0.0,1
+Microsoft,West US,USD,0.0006674774999999999,0.0006674774999999999,4
+AWS,United States,USD,0.000102655,0.0,3
+Microsoft,West US 2,USD,4.9576e-05,4.9576e-05,4
+AWS,EU (Stockholm),USD,2.23218e-05,0.0,4
+AWS,Canada,USD,1e-05,0.0,1
+AWS,Middle East,USD,1.2988e-06,0.0,1
+AWS,External,USD,0.0,0.0,212
+AWS,Asia Pacific (Hyderabad),USD,0.0,0.0,1
+AWS,India,USD,0.0,0.0,1
+AWS,South America,USD,0.0,0.0,1
+Microsoft,North Europe,USD,0.0,0.0,1
+Microsoft,East US 2,USD,-0.15189734578,-0.15189734578,10

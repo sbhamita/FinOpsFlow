@@ -1,0 +1,4 @@
+ProviderName,BillingCurrency,TotalBilledCost,TotalEffectiveCost,TotalRecords
+AWS,USD,18.0066386184,13.0,942
+Microsoft,USD,1.97651418586,1.97651418586,51
+Oracle,USD,0.53707392473,0.0,7
