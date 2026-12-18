@@ -1,0 +1,30 @@
+{
+    "dataset_information": {
+        "total_records": 536641,
+        "total_columns": 13,
+        "date_start": "2010-12-01 08:26:00",
+        "date_end": "2011-12-09 12:50:00",
+        "original_currency": "GBP"
+    },
+    "revenue_analysis": {
+        "gross_revenue": 10642110.804000001,
+        "return_value": 0.0,
+        "net_revenue_after_returns": 10642110.804000001,
+        "valid_sales_records": 524878
+    },
+    "order_and_customer_analysis": {
+        "unique_sales_invoices": 19960,
+        "unique_identified_customers": 4338
+    },
+    "returns_and_cancellations": {
+        "return_records": 1336,
+        "cancelled_records": 9251,
+        "cancelled_invoices": 3836
+    },
+    "top_performers": {
+        "top_product": "DOTCOM POSTAGE",
+        "top_product_revenue": 206248.77,
+        "top_country": "United Kingdom",
+        "top_country_revenue": 9001744.094
+    }
+}

@@ -325,3 +325,290 @@ print(
 )
 
 
+# ==================================================
+# STEP 12: MONTHLY REVENUE VISUALIZATION
+# ==================================================
+
+print("\nGenerating monthly revenue chart...")
+
+plt.figure(figsize=(12, 6))
+
+plt.plot(
+    monthly_revenue["Month"],
+    monthly_revenue["TotalRevenue"],
+    marker="o"
+)
+
+plt.title("Monthly Retail Revenue Trend")
+
+plt.xlabel("Month")
+
+plt.ylabel("Revenue (GBP)")
+
+plt.xticks(rotation=45)
+
+plt.grid(True)
+
+plt.tight_layout()
+
+monthly_chart = (
+    VISUALIZATION_DIR / "monthly_retail_revenue.png"
+)
+
+plt.savefig(
+    monthly_chart,
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+plt.close()
+
+print("Monthly revenue chart saved:", monthly_chart)
+
+
+# ==================================================
+# STEP 13: TOP 10 PRODUCTS VISUALIZATION
+# ==================================================
+
+print("\nGenerating top products chart...")
+
+plt.figure(figsize=(12, 7))
+
+plt.barh(
+    top_products["Description"],
+    top_products["TotalRevenue"]
+)
+
+plt.title("Top 10 Products by Revenue")
+
+plt.xlabel("Revenue (GBP)")
+
+plt.ylabel("Product")
+
+plt.gca().invert_yaxis()
+
+plt.tight_layout()
+
+product_chart = (
+    VISUALIZATION_DIR / "top_10_products_by_revenue.png"
+)
+
+plt.savefig(
+    product_chart,
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+plt.close()
+
+print("Product chart saved:", product_chart)
+
+
+# ==================================================
+# STEP 14: TOP 10 COUNTRIES VISUALIZATION
+# ==================================================
+
+print("\nGenerating country revenue chart...")
+
+top_countries = country_revenue.head(10).copy()
+
+plt.figure(figsize=(12, 7))
+
+plt.barh(
+    top_countries["Country"],
+    top_countries["TotalRevenue"]
+)
+
+plt.title("Top 10 Countries by Retail Revenue")
+
+plt.xlabel("Revenue (GBP)")
+
+plt.ylabel("Country")
+
+plt.gca().invert_yaxis()
+
+plt.tight_layout()
+
+country_chart = (
+    VISUALIZATION_DIR / "top_10_countries_by_revenue.png"
+)
+
+plt.savefig(
+    country_chart,
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+plt.close()
+
+print("Country chart saved:", country_chart)
+
+
+# ==================================================
+# STEP 15: TOP 10 CUSTOMERS VISUALIZATION
+# ==================================================
+
+print("\nGenerating top customers chart...")
+
+top_customers = customer_summary.head(10).copy()
+
+plt.figure(figsize=(12, 7))
+
+plt.barh(
+    top_customers["CustomerID"].astype(str),
+    top_customers["TotalRevenue"]
+)
+
+plt.title("Top 10 Customers by Revenue")
+
+plt.xlabel("Revenue (GBP)")
+
+plt.ylabel("Customer ID")
+
+plt.gca().invert_yaxis()
+
+plt.tight_layout()
+
+customer_chart = (
+    VISUALIZATION_DIR / "top_10_customers_by_revenue.png"
+)
+
+plt.savefig(
+    customer_chart,
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+plt.close()
+
+print("Customer chart saved:", customer_chart)
+
+
+# ==================================================
+# STEP 16: EXPORT BUSINESS EDA SUMMARY TABLES
+# ==================================================
+
+print("\nExporting business EDA summary tables...")
+
+monthly_revenue.to_csv(
+    REPORT_DIR / "monthly_revenue_summary.csv",
+    index=False
+)
+
+top_products.to_csv(
+    REPORT_DIR / "top_products_summary.csv",
+    index=False
+)
+
+country_revenue.to_csv(
+    REPORT_DIR / "country_revenue_summary.csv",
+    index=False
+)
+
+customer_summary.to_csv(
+    REPORT_DIR / "customer_revenue_summary.csv",
+    index=False
+)
+
+
+# ==================================================
+# STEP 17: GENERATE CONSOLIDATED BUSINESS EDA REPORT
+# ==================================================
+
+business_eda_report = {
+
+    "dataset_information": {
+        "total_records": int(len(df)),
+        "total_columns": int(len(df.columns)),
+        "date_start": str(df["InvoiceDate"].min()),
+        "date_end": str(df["InvoiceDate"].max()),
+        "original_currency": "GBP"
+    },
+
+    "revenue_analysis": {
+        "gross_revenue": float(gross_revenue),
+        "return_value": float(total_return_value),
+        "net_revenue_after_returns": float(net_revenue),
+        "valid_sales_records": int(total_sales_records)
+    },
+
+    "order_and_customer_analysis": {
+        "unique_sales_invoices": int(total_orders),
+        "unique_identified_customers": int(total_customers)
+    },
+
+    "returns_and_cancellations": {
+        "return_records": int(total_return_records),
+        "cancelled_records": int(total_cancelled_records),
+        "cancelled_invoices": int(
+            cancelled_df["InvoiceNo"].nunique()
+        )
+    },
+
+    "top_performers": {
+        "top_product": str(
+            top_products.iloc[0]["Description"]
+        ) if not top_products.empty else None,
+
+        "top_product_revenue": float(
+            top_products.iloc[0]["TotalRevenue"]
+        ) if not top_products.empty else 0.0,
+
+        "top_country": str(
+            country_revenue.iloc[0]["Country"]
+        ) if not country_revenue.empty else None,
+
+        "top_country_revenue": float(
+            country_revenue.iloc[0]["TotalRevenue"]
+        ) if not country_revenue.empty else 0.0
+    }
+}
+
+business_report_file = (
+    REPORT_DIR / "business_eda_report.json"
+)
+
+with open(
+    business_report_file,
+    "w",
+    encoding="utf-8"
+) as file:
+
+    json.dump(
+        business_eda_report,
+        file,
+        indent=4
+    )
+
+
+# ==================================================
+# STEP 18: DISPLAY FINAL BUSINESS EDA SUMMARY
+# ==================================================
+
+print("\n====================================")
+print("BUSINESS EDA IMPLEMENTATION COMPLETED")
+print("====================================")
+
+print("Gross Revenue (GBP):", round(gross_revenue, 2))
+
+print("Net Revenue After Returns (GBP):", round(net_revenue, 2))
+
+print("Top Country:", country_revenue.iloc[0]["Country"])
+
+print("Top Product:", top_products.iloc[0]["Description"])
+
+print("Total Sales Orders:", total_orders)
+
+print("Total Identified Customers:", total_customers)
+
+print("\nBusiness EDA report saved:", business_report_file)
+
+print("\nAll Business EDA reports and charts saved successfully!")
