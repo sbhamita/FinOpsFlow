@@ -44,3 +44,104 @@ FROM cloud_billing
 GROUP BY RegionName
 ORDER BY total_billed_cost DESC;
 
+
+-- QUERY 4: Daily cloud cost trend
+
+SELECT
+    DATE(ChargePeriodStart) AS billing_date,
+    ROUND(SUM(BilledCost), 4) AS daily_billed_cost
+FROM cloud_billing
+WHERE ChargePeriodStart IS NOT NULL
+GROUP BY DATE(ChargePeriodStart)
+ORDER BY billing_date;
+
+
+-- QUERY 5: Investigate negative cloud costs
+
+SELECT
+    ProviderName,
+    ServiceName,
+    COUNT(*) AS negative_cost_records,
+    ROUND(SUM(BilledCost), 4) AS total_negative_cost
+FROM cloud_billing
+WHERE BilledCost < 0
+GROUP BY ProviderName, ServiceName
+ORDER BY total_negative_cost ASC;
+
+
+-- =========================================================
+-- PART B: RETAIL BUSINESS ANALYSIS
+-- =========================================================
+
+-- QUERY 6: Monthly retail revenue
+
+SELECT
+    DATE_FORMAT(InvoiceDate, '%Y-%m') AS sales_month,
+    COUNT(*) AS total_sales_records,
+    ROUND(SUM(LineRevenue), 2) AS monthly_revenue
+FROM retail_transactions
+WHERE IsValidPositiveSale = TRUE
+GROUP BY DATE_FORMAT(InvoiceDate, '%Y-%m')
+ORDER BY sales_month;
+
+
+-- QUERY 7: Top 10 products by revenue
+
+SELECT
+    StockCode,
+    MAX(Description) AS product_name,
+    SUM(Quantity) AS total_quantity_sold,
+    ROUND(SUM(LineRevenue), 2) AS total_revenue
+FROM retail_transactions
+WHERE IsValidPositiveSale = TRUE
+GROUP BY StockCode
+ORDER BY total_revenue DESC
+LIMIT 10;
+
+
+-- QUERY 8: Revenue by country
+
+SELECT
+    Country,
+    COUNT(*) AS total_transactions,
+    ROUND(SUM(LineRevenue), 2) AS total_revenue
+FROM retail_transactions
+WHERE IsValidPositiveSale = TRUE
+GROUP BY Country
+ORDER BY total_revenue DESC
+LIMIT 10;
+
+
+-- QUERY 9: Top 10 customers by revenue
+
+SELECT
+    CustomerID,
+    COUNT(DISTINCT InvoiceNo) AS total_invoices,
+    ROUND(SUM(LineRevenue), 2) AS total_revenue
+FROM retail_transactions
+WHERE IsValidPositiveSale = TRUE
+  AND CustomerID IS NOT NULL
+GROUP BY CustomerID
+ORDER BY total_revenue DESC
+LIMIT 10;
+
+
+-- QUERY 10: Returns and cancellations summary
+
+SELECT
+    SUM(CASE
+        WHEN IsCancelled = TRUE THEN 1
+        ELSE 0
+    END) AS cancelled_records,
+
+    SUM(CASE
+        WHEN IsReturn = TRUE AND IsCancelled = FALSE THEN 1
+        ELSE 0
+    END) AS return_records,
+
+    SUM(CASE
+        WHEN IsValidPositiveSale = TRUE THEN 1
+        ELSE 0
+    END) AS valid_sale_records
+
+FROM retail_transactions;
