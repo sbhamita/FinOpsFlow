@@ -162,3 +162,82 @@ queries = {
 }
 
 
+# ------------------------------------------------------------
+# STEP 3: EXECUTE QUERIES AND EXPORT RESULTS
+# ------------------------------------------------------------
+
+def run_analysis():
+
+    connection = None
+    cursor = None
+
+    try:
+
+        # Establish MySQL connection
+        connection = create_connection()
+
+        if connection is None:
+            print("Database connection failed. Analysis stopped.")
+            return
+
+        # Create a cursor that returns results as dictionaries
+        cursor = connection.cursor(dictionary=True)
+
+        print("\n============================================")
+        print(" FINOPSFLOW - SQL ANALYSIS RESULTS")
+        print("============================================")
+
+        # Execute each SQL query
+        for query_name, sql_query in queries.items():
+
+            print("\n--------------------------------------------")
+            print(f"Running query: {query_name}")
+            print("--------------------------------------------")
+
+            cursor.execute(sql_query)
+
+            # Fetch all rows returned by the query
+            results = cursor.fetchall()
+
+            # Convert the results into a Pandas DataFrame
+            df = pd.DataFrame(results)
+
+            # Display the query results
+            if df.empty:
+                print("No records found.")
+            else:
+                print(df.to_string(index=False))
+
+            # Save the results as a CSV file
+            output_file = REPORT_DIR / f"{query_name}.csv"
+
+            df.to_csv(output_file, index=False)
+
+            print(f"\nReport saved: {output_file}")
+
+        print("\n============================================")
+        print(" ALL 10 SQL QUERIES EXECUTED SUCCESSFULLY")
+        print("============================================")
+
+    except Exception as error:
+
+        print("\nAn error occurred during SQL analysis:")
+        print(error)
+
+    finally:
+
+        # Close cursor and database connection
+        if cursor is not None:
+            cursor.close()
+
+        if connection is not None and connection.is_connected():
+            connection.close()
+            print("\nMySQL connection closed.")
+
+
+# ------------------------------------------------------------
+# STEP 4: RUN THE SCRIPT
+# ------------------------------------------------------------
+
+if __name__ == "__main__":
+    run_analysis()
