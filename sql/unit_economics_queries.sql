@@ -101,3 +101,40 @@ GROUP BY
 ORDER BY
     cb1.BillingCurrency,
     Total_Billed_Cost DESC;
+
+
+
+-- =====================================================
+-- QUERY 3: CLOUD SERVICE COST ANALYSIS
+-- =====================================================
+
+SELECT
+    BillingCurrency,
+
+    ProviderName,
+
+    ServiceName,
+
+    COUNT(*) AS Total_Records,
+
+    ROUND(SUM(BilledCost), 4)
+        AS Total_Billed_Cost,
+
+    ROUND(SUM(EffectiveCost), 4)
+        AS Total_Effective_Cost,
+
+    ROUND(AVG(BilledCost), 4)
+        AS Average_Billed_Cost_Per_Record
+
+FROM cloud_billing
+
+GROUP BY
+    BillingCurrency,
+    ProviderName,
+    ServiceName
+
+ORDER BY
+    Total_Billed_Cost DESC
+
+LIMIT 10;
+
