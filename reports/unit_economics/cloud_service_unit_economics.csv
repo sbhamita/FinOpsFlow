@@ -1,0 +1,34 @@
+BillingCurrency,ProviderName,ServiceName,Total_Records,Total_Billed_Cost,Total_Effective_Cost
+USD,AWS,Amazon Elastic Compute Cloud,554,16.0416930505,13.0
+USD,Microsoft,Azure Kubernetes Service,1,1.58088,1.58088
+USD,AWS,Amazon Relational Database Service,13,0.7532270852,0.0
+USD,Oracle,COMPUTE,5,0.536,0.0
+USD,Microsoft,Azure DB for MySQL,1,0.37096774194,0.37096774194
+USD,AWS,Red Hat OpenShift Service on AWS,1,0.342,0.0
+USD,AWS,Elastic Load Balancing,97,0.3136842445,0.0
+USD,AWS,AmazonCloudWatch,63,0.2201695838,0.0
+USD,Microsoft,Virtual Machines,1,0.17568072,0.17568072
+USD,AWS,Amazon Virtual Private Cloud,57,0.1655403143,0.0
+USD,AWS,Amazon Elastic Container Service for Kubernetes,1,0.1,0.0
+USD,AWS,Amazon Elastic Container Service,40,0.0204838113,0.0
+USD,AWS,Amazon CloudFront,11,0.0125233921,0.0
+USD,AWS,Amazon Elastic File System,2,0.009547498500000001,0.0
+USD,AWS,AWS Lambda,9,0.0089392163,0.0
+USD,AWS,AWS WAF,1,0.0069444445,0.0
+USD,AWS,AWS Key Management Service,4,0.0041666667,0.0
+USD,AWS,Amazon DynamoDB,7,0.0034354999999999998,0.0
+USD,AWS,AWS Security Hub,1,0.002,0.0
+USD,AWS,Amazon Simple Storage Service,36,0.0018150185,0.0
+USD,Oracle,BLOCK_STORAGE,1,0.00107392473,0.0
+USD,Microsoft,Storage Accounts,38,0.0008829155,0.0008829155
+USD,AWS,Amazon EC2 Container Registry (ECR),5,0.0002891696,0.0
+USD,AWS,Amazon Simple Queue Service,14,8.48e-05,0.0
+USD,AWS,AWS Systems Manager,8,4e-05,0.0
+USD,AWS,AWS Step Functions,4,2.50383e-05,0.0
+USD,AWS,Amazon API Gateway,1,1.51837e-05,0.0
+USD,AWS,Amazon Route 53,1,1.36e-05,0.0
+USD,AWS,Amazon Simple Notification Service,4,1.0006e-06,0.0
+USD,Microsoft,Virtual Machine Scale Sets,1,3.702e-07,3.702e-07
+USD,AWS,AWS CloudTrail,8,0.0,0.0
+USD,Oracle,NETWORK,1,0.0,0.0
+USD,Microsoft,Azure Machine Learning,9,-0.15189756178,-0.15189756178

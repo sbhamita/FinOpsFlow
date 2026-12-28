@@ -1,0 +1,4 @@
+ProviderName,ServiceName,negative_cost_records,total_negative_cost
+AWS,Amazon Elastic Compute Cloud,1,-2.6137
+Microsoft,Azure Machine Learning,5,-0.1619
+Microsoft,Storage Accounts,7,-0.0001

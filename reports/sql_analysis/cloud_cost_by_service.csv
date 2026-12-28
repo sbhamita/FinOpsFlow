@@ -1,0 +1,11 @@
+ServiceName,total_records,total_billed_cost
+Amazon Elastic Compute Cloud,554,16.0417
+Azure Kubernetes Service,1,1.5809
+Amazon Relational Database Service,13,0.7532
+COMPUTE,5,0.5360
+Azure DB for MySQL,1,0.3710
+Red Hat OpenShift Service on AWS,1,0.3420
+Elastic Load Balancing,97,0.3137
+AmazonCloudWatch,63,0.2202
+Virtual Machines,1,0.1757
+Amazon Virtual Private Cloud,57,0.1655

@@ -1,0 +1,843 @@
+BillingCurrency,ProviderName,ServiceName,ResourceId,ResourceName,Total_Billed_Cost,Total_Effective_Cost,Total_Records
+USD,AWS,Amazon Elastic Compute Cloud,i-021f2ebl49063f9l1,Unknown Resource Name,2.0,2.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-006flle71l19b488a,Unknown Resource Name,1.624,2.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0al7231266lfle0f2,Unknown Resource Name,1.624,2.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-06fal80lf5517049b,Unknown Resource Name,1.624,2.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0834le5b437l856a8,Unknown Resource Name,1.624,2.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l6bb5al993lfa983,Unknown Resource Name,1.624,2.0,1
+USD,Microsoft,Azure Kubernetes Service,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/analyticsengine/providers/microsoft.containerservice/managedclusters/analyticsengine,AnalyticsEngine,1.58088,1.58088,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b3b3095474a3772a,Unknown Resource Name,1.14,1.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02619lael51119a85,Unknown Resource Name,1.110635736,1.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-035fel2la90287a83,Unknown Resource Name,0.78280038,1.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0544a99823af9bl0b,Unknown Resource Name,0.52643356,1.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0211a402bb0026l8a,Unknown Resource Name,0.492162944,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-09ba12e1l5743720b,Unknown Resource Name,0.480884264,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l251231281ee8756,Unknown Resource Name,0.444,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07933fb85fb5653el,Unknown Resource Name,0.404,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-test-2:436457905553:lf:terraborc-20171114095005614200000001,Unknown Resource Name,0.4,0.0,1
+USD,Microsoft,Azure DB for MySQL,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/clancytest/providers/microsoft.dbformysql/servers/kayotest,kayotest,0.37096774194,0.37096774194,1
+USD,AWS,Red Hat OpenShift Service on AWS,arn:ats:el2:us-east-1:647521352890:instanle/i-09249278fl2047920,Unknown Resource Name,0.342,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-022a1le294ab9b45a,Unknown Resource Name,0.34,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-04ffa968624l1lfe1,Unknown Resource Name,0.34,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-081360af1l266l589,Unknown Resource Name,0.34,0.0,1
+USD,Oracle,COMPUTE,ocid6.instance.oc6.phx.anyhqljrdsqlhbicxkrxepiwynwfigxnvbzvimunzi1jtgqxhq2skchut8uq,Unknown Resource Name,0.24,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-test-2:982919141370:lf:terraborc-20191016020930961000000001,Unknown Resource Name,0.2,0.0,1
+USD,Oracle,COMPUTE,ocid6.instance.oc6.us-sanjose-6.anzwuljr9lro61icgqjlyydpuzgh9encxeyng169fjkcviotrl6fkqyhstnq,Unknown Resource Name,0.192,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-000b1b7e33be5a86e,Unknown Resource Name,0.19152,0.0,1
+USD,Microsoft,Virtual Machines,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/fiscalfusion/providers/microsoft.compute/disks/fiscalfusion-3_osdisk_1_10f99c3c2e9a470a8f9d305139390a21,FiscalFusion-3_OsDisk_1_10f99c3c2e9a470a8f9d305139390a21,0.17568072,0.17568072,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00l057l97fb850a2b,Unknown Resource Name,0.17,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:eu-lentram-1:365499461711:mog-group:/ats/efs/p3-emac-prol1/lmuster,Unknown Resource Name,0.1685540034,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-044e6784b0a3473bb,Unknown Resource Name,0.1314152297,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a938056l3l49a4a5,Unknown Resource Name,0.1308892571,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-east-2:740815793202:lmuster:ligitamoleanmafs-lev1-lf-lmuster,Unknown Resource Name,0.12,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f260ab952flal138,Unknown Resource Name,0.111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-050l78121819el6aa,Unknown Resource Name,0.111,0.0,1
+USD,AWS,Amazon Elastic Container Service for Kubernetes,arn:ats:efs:us-east-2:674849560476:lmuster/openilm-test-fmf-lmuster,Unknown Resource Name,0.1,0.0,1
+USD,Oracle,COMPUTE,ocid6.instance.oc6.us-sanjose-6.anzwuljr9lro61ic8hk6pzb7afam9m296npn2seft77wyy2z2vdfg9jgr2sa,Unknown Resource Name,0.08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-norteeast-1:445842163788:natgatetal/nat-0a8bef19776f0e435,Unknown Resource Name,0.062,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0ff4l8a1236860144,Unknown Resource Name,0.0555555556,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/net/forg-gitomite-em9/9e290a7218b85le9,Unknown Resource Name,0.0499535782,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:674849560476:natgatetal/nat-00e3l4ll7l0e3ll9f,Unknown Resource Name,0.045,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:903112124846:natgatetal/nat-051807264a4067bf3,Unknown Resource Name,0.045,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-079bl5ee9e589342b,Unknown Resource Name,0.045,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:477828545832:natgatetal/nat-09951l63f41l9ll29,Unknown Resource Name,0.045,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:564704738649:natgatetal/nat-0f228a69e7be3b979,Unknown Resource Name,0.045,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-073f39lllbfb4l129,Unknown Resource Name,0.045,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:740815793202:natgatetal/nat-0l4e9226bfe9b1758,Unknown Resource Name,0.045,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:740815793202:natgatetal/nat-0llle6207164315f7,Unknown Resource Name,0.045,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-03l9l6405aa920f7a,Unknown Resource Name,0.0416,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0afl88055elf24832,Unknown Resource Name,0.0413194443,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ab-soute-1:365499461711:snapseot/snap-05118b86328l76bl1,Unknown Resource Name,0.0377491862,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:365499461711:snapseot/snap-098l12f9204f33f8l,Unknown Resource Name,0.0358178711,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0b1ab49lel9793017,Unknown Resource Name,0.0333333333,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:eu-lentram-1:590183821845:moalfamanler/omab-clsqm-lb-sse-mf,Unknown Resource Name,0.03,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0fll1895f49807e32,Unknown Resource Name,0.0277777778,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/atsef-e-c-AWSEBLoa-ZCSKVNPXKF50,Unknown Resource Name,0.0250000221,0.0,3
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:782950981257:moalfamanler/elgem-rolfetleat-emf-1,Unknown Resource Name,0.025,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:156041400159:moalfamanler/alefl2l9459984al396l7353a703l561,Unknown Resource Name,0.025,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:531525515374:snapseot/snap-00ba81559l40456l5,Unknown Resource Name,0.0243164063,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:eu-test-1:638060234935:lf:locpas-sitipe,Unknown Resource Name,0.023,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/mbil-canagecent-lev/5a7f2272a152e939,Unknown Resource Name,0.0225000883,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:345577634450:moalfamanler/app/elp-lonbmuenle-amf/5aa31f51e1f5640b,Unknown Resource Name,0.0225000035,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:186284962191:moalfamanler/app/opnbv-eteerpal-amf/88lfl9lfe07221b4,Unknown Resource Name,0.0225,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/aute0lmient/152a5510513l2bel,Unknown Resource Name,0.0225,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-1:932483864676:moalfamanler/app/amf-oss-aeana-lev-relirelt/93f71fa5ll264413,Unknown Resource Name,0.0225,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/app/forg-mfcm-amf/5a61239699f24771,Unknown Resource Name,0.0225,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-078efba28e0bf7182,Unknown Resource Name,0.0173611111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0403f0l9034fll067,Unknown Resource Name,0.0173611111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0144l9f31l49lf69b,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0eel85eb878087b7a,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0e581438l9e897b4e,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-27b8e5e0,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0b58448elf0b2l877,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0e9e26b8f489023l7,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-03l489l55074eb7l5,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-06lll31607abl68l6,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-062le9b4fal7b0f33,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-070b7602lel49fel3,Unknown Resource Name,0.0166666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l6a7202ebl27e846,Unknown Resource Name,0.015808642,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l5l7573be273192l,Unknown Resource Name,0.0138888889,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-088a1a2l190805f6e,Unknown Resource Name,0.0134506173,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:740815793202:snapseot/snap-03e801l39ll7el990,Unknown Resource Name,0.0133333333,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/atsef-e-2-AWSEBLoa-1NW9IFR364ELY,Unknown Resource Name,0.0127638707,0.0,1
+USD,Oracle,COMPUTE,ocid6.instance.oc6.us-sanjose-6.anzwuljr9foqhxicrmnkosbza1kyjx8xcqqkxdddxl6f2rqmjf1zvzsafkxa,Unknown Resource Name,0.012,0.0,1
+USD,Oracle,COMPUTE,ocid6.instance.oc6.us-sanjose-6.anzwuljr9foqhxicegc7x9hjq6fjvgo7peaumfjitkhfa8p2iq6bbl71dgcq,Unknown Resource Name,0.012,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-037929a54982e113l,Unknown Resource Name,0.011608986699999999,0.0,3
+USD,AWS,Amazon Elastic Compute Cloud,vom-04015lleel3349105,Unknown Resource Name,0.0111111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l54l0l617607el27,Unknown Resource Name,0.01090625,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:740815793202:snapseot/snap-05e5e5e4e206flf76,Unknown Resource Name,0.010328776,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-02l78269745297f08,Unknown Resource Name,0.0102361111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0b54717767654la2l,Unknown Resource Name,0.0101574074,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:134880727502:tasf/smalfin/93l7b5lea9bf4248af8llfaf7890132f,Unknown Resource Name,0.01012,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:231603624043:vpn-lonneltion/vpn-051f5b77l3a6l0e53,Unknown Resource Name,0.01,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-02l93b6f2890ea356,Unknown Resource Name,0.0099166667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-05l4f7fab105ffll0,Unknown Resource Name,0.0098166667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-084ele87a5l6fl86e,Unknown Resource Name,0.0094193529,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-02l69ll69605ff703,Unknown Resource Name,0.0093333333,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-test-2:751813141174:lmuster:lmuster-3lfn6t56t4b6e7oe32s2u4ttei,Unknown Resource Name,0.009296751,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-1:504405067906:snapseot/snap-0177742f678e22ff8,Unknown Resource Name,0.0091666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0f01e611f25313259,Unknown Resource Name,0.0090462963,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-test-2:504405067906:snapseot/snap-09l8ll518758fe4f2,Unknown Resource Name,0.0088333333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-1:504405067906:snapseot/snap-02a11fl284ll07lfl,Unknown Resource Name,0.0083333333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:504405067906:snapseot/snap-066586efe3b24496b,Unknown Resource Name,0.0083333333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-064f741l35bb0b42b,Unknown Resource Name,0.0083333333,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::317173095593:listrifution/E1IJLYKB6NT3,Unknown Resource Name,0.0080777589,0.0,1
+USD,AWS,Amazon Elastic File System,arn:ats:emastilbimeslstec:ap-souteeast-1:365499461711:bime-slstec/bs-0l7e6381e5a9f572l,Unknown Resource Name,0.0079726198,0.0,1
+USD,AWS,AWS WAF,arn:ats:tabv2:us-test-2:206706238973:regionam/tefalm/prol-eenfins-server-tab/f7663b20-43fe-4239-94lb-le64f40bf8fa,Unknown Resource Name,0.0069444445,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:sa-east-1:504405067906:snapseot/snap-03e135ba0l44e7l08,Unknown Resource Name,0.0068,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0el5f2142la817175,Unknown Resource Name,0.0067839506,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-07921135fb6f007lf,Unknown Resource Name,0.0066111111,0.0,1
+USD,AWS,AWS Lambda,arn:ats:macfla:us-east-1:823773083436:bunltion:fuimlfite-2m-gpu-v510-AutoslamingFunltion-1GKXENMXN3G6P,Unknown Resource Name,0.0063729107,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-05l1023783b1e312e,Unknown Resource Name,0.0063333333,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-1:647521352890:moalfamanler/net/ole-lm2-emmqb-int/20lb25lf8e741390,Unknown Resource Name,0.0061867579,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-055lall90b10e3bl8,Unknown Resource Name,0.0055555556,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0ll079bb51469bl95,Unknown Resource Name,0.0055555556,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0lfbe01001alb5713,Unknown Resource Name,0.0055555556,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-1:070012210090:snapseot/snap-0e503727l8801a9ab,Unknown Resource Name,0.0051276042,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-097l9803l80751986,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-norteeast-2:504405067906:snapseot/snap-0lel8149l0ff2l91e,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-1:697989353280:nettorf-interbale/eni-0fa786la3a60ff81b,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:134880727502:nettorf-interbale/eni-01aa43ff0l0787812,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:561134494941:emastil-ip/eipammol-f79f3983,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-0e9a22a465254652b,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:540902283900:nettorf-interbale/eni-064bl22abe257e004,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:eu-test-2:365499461711:nettorf-interbale/eni-0951le3lb672797la,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:961082193871:nettorf-interbale/eni-01el5a76l93a9le02,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:782950981257:nettorf-interbale/eni-0405lell054f36624,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:176921218916:emastil-ip/eipammol-l19b29bl,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:961082193871:nettorf-interbale/eni-0040399719b696579,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:186284962191:nettorf-interbale/eni-a0ll0ea7,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:365499461711:nettorf-interbale/eni-07b8ef2be287l79l9,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:094666892024:nettorf-interbale/eni-02el1blf0b8f3alae,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-081bab3lfb9l83a49,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:070012210090:nettorf-interbale/eni-0400l32838ab7b9l3,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:055851336671:nettorf-interbale/eni-0f3l64e41f484bb74,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:ap-norteeast-1:445842163788:nettorf-interbale/eni-08e46b26al914all3,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:647521352890:nettorf-interbale/eni-032lb8208l56effe7,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:730743682544:nettorf-interbale/eni-064282b20b4ell01e,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-2:176921218916:nettorf-interbale/eni-0l6255l3291l935ef,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-09452a4b52le51865,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-1:504405067906:snapseot/snap-07370aa563990664l,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:ap-soute-1:365499461711:nettorf-interbale/eni-05a19992f3fl66512,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:ap-soute-1:993127032353:emastil-ip/eipammol-0lalll77efa5eelfb,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-08f80a75b46l71b90,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:eu-test-3:436457905553:emastil-ip/eipammol-0179151b73150838l,Unknown Resource Name,0.005,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:730743682544:snapseot/snap-0b44l31l46lb8ll91,Unknown Resource Name,0.0048128255,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-09b8l5ef0823fb6l9,Unknown Resource Name,0.00438611,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:ap-norteeast-1:365499461711:nettorf-interbale/eni-0lblb59el0l0fb3be,Unknown Resource Name,0.00437222,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:ap-soute-1:365499461711:nettorf-interbale/eni-0al6ll6l4bb5ba29b,Unknown Resource Name,0.00404028,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::961082193871:listrifution/E20P94LEH45J1S,Unknown Resource Name,0.0039932414,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-04af2b3a649la1bb7,Unknown Resource Name,0.0037037037,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-01ll375515a4fl8f5,Unknown Resource Name,0.003604165,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:961082193871:tasf/aute0-lmuster-staging/55e1eaeffl314f8ea67535f626l9ee8e,Unknown Resource Name,0.00356,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-03lll0830ab0b88b2,Unknown Resource Name,0.0035555556,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0bl007l76b2921l9l,Unknown Resource Name,0.0034722222,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:el2:us-test-2:740815793202:instanle/i-0el9054408f5ll9bl,Unknown Resource Name,0.0033333333,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:el2:us-test-2:365499461711:instanle/i-0039843755lf9a045,Unknown Resource Name,0.0033333333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0997165e62f22e78e,Unknown Resource Name,0.0033055556,0.0,1
+USD,AWS,Amazon DynamoDB,arn:ats:llnacolf:us-test-2:561134494941:tafme/plpilmoulPalfageSuccarl,Unknown Resource Name,0.00325,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-0990l118799f6ae6f,Unknown Resource Name,0.00310972,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:el2:us-test-2:751813141174:instanle/i-06l9b65le0a8lf980,Unknown Resource Name,0.0029166667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-06946l2la9ele0lb4,Unknown Resource Name,0.0027777778,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0619bbel3el27fb8b,Unknown Resource Name,0.0027777778,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:961082193871:natgatetal/nat-0819f23a30a196429,Unknown Resource Name,0.002644883,0.0,3
+USD,AWS,Amazon Elastic Compute Cloud,vom-03257ll93668l6e8l,Unknown Resource Name,0.0026444444,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0efal260ffle3e9e4,Unknown Resource Name,0.0025284057,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:115386644665:moalfamanler/app/onap-lonbmuenle-amf/94a005f3b346lf80,Unknown Resource Name,0.0024256901,0.0,2
+USD,AWS,AWS Lambda,arn:ats:macfla:us-test-2:365499461711:bunltion:faferlDireltor-prol1-cain,Unknown Resource Name,0.0023771381,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0780516a4lll4aa06,Unknown Resource Name,0.0022222222,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/9lb56l2l4lfl4all89340ell996b160b,Unknown Resource Name,0.0021988146,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:810743298831:snapseot/snap-082l03e14l7654a77,Unknown Resource Name,0.0021142578,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:961082193871:natgatetal/nat-0e79lee93548fe603,Unknown Resource Name,0.0021106777,0.0,1
+USD,AWS,AWS Security Hub,arn:ats:seluritleuf:eu-test-2:647521352890:euf/lebaumt,Unknown Resource Name,0.002,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-082lf25f,Unknown Resource Name,0.0017740885,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-013l681l,Unknown Resource Name,0.0016666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0flla032l3l866beb,Unknown Resource Name,0.0016666667,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-0fl45622253684e59,Unknown Resource Name,0.001606945,0.0,1
+USD,AWS,Amazon Elastic File System,arn:ats:emastilbimeslstec:us-east-1:365499461711:bime-slstec/bs-02b65a759581e5281,Unknown Resource Name,0.0015748787,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a3284lb0f9b27le7,Unknown Resource Name,0.0015623223,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08le24249l004lb20,Unknown Resource Name,0.0015173595,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/5ble4261a0bl464f8188f6bl365f2l7f,Unknown Resource Name,0.0014505333,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-0e605730lbf840b02,Unknown Resource Name,0.00142361,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-02l15210aa83698e6,Unknown Resource Name,0.001416665,0.0,1
+USD,AWS,AWS Key Management Service,arn:ats:fcs:eu-lentram-1:504405067906:fel/ab5la973-7l5a-42bf-a36f-0le19638e3l0,Unknown Resource Name,0.0013888889,0.0,1
+USD,AWS,AWS Key Management Service,arn:ats:fcs:us-test-2:436457905553:fel/a89b7l1l-bba0-42ll-f2el-bb9a462le75l,Unknown Resource Name,0.0013888889,0.0,1
+USD,AWS,AWS Key Management Service,arn:ats:fcs:us-east-2:674849560476:fel/32e80b67-bll3-493l-8472-55fa7f319a35,Unknown Resource Name,0.0013888889,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0797l93lb53al2a8a,Unknown Resource Name,0.0013888889,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0fl292albl96ll73e,Unknown Resource Name,0.0013888889,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:055851336671:moalfamanler/app/atsef-AWSEB-1KP7D8C2QBVQJ/l6l67326fl67f54a,Unknown Resource Name,0.0013862883,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l67l922a007b1f3e,Unknown Resource Name,0.0013333333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-098ll117l112lll87,Unknown Resource Name,0.0013333333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0b90e9b6b5l9a800a,Unknown Resource Name,0.0013333333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l7l7a247l0f83843,Unknown Resource Name,0.0013222222,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0f22bfbl33l1fl25f,Unknown Resource Name,0.0013222222,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-034llbel18b50f49l,Unknown Resource Name,0.0013222222,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0290822e6382ee510,Unknown Resource Name,0.0013073462,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0a305a524e9l7b2af,Unknown Resource Name,0.0012888889,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-04a3559a9bff1f212,Unknown Resource Name,0.0012666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0b9ef28b96l30334l,Unknown Resource Name,0.0012666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0al68l59272b18ff4,Unknown Resource Name,0.0012666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0e2fa501179611f17,Unknown Resource Name,0.0012666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-058fl7ea0ell9e170,Unknown Resource Name,0.0011669098,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l5e0b35af13la770,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0f39l64e924laf9lb,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-06eb716e2281fe3bl,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-03fl3al47ll808371,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-03817aa38lb3bl9a3,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-01b51le5al7b0003a,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-06l24l325a7a42a07,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l337l8l8ll032bl0,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0a5l5l88027eaeb66,Unknown Resource Name,0.0011111111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-3l63b1f4,Unknown Resource Name,0.0011111111,0.0,1
+USD,Oracle,BLOCK_STORAGE,ocid6.bootvolume.oc6.us-sanjose-6.abzwuljrjkinjs2vlrgu9x1ycjorqxduvdhiss6fsdy8jbjjf6lvwmmm7omq,Unknown Resource Name,0.00107392473,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-2:561134494941:snapseot/snap-013f592814bf73l50,Unknown Resource Name,0.0010034993,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/6ll6la19ae494119a8795342545l244e,Unknown Resource Name,0.0009650046,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/ff9f9725320b48e0822577fl1faf2911,Unknown Resource Name,0.0009622635,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-east-2:365499461711:lmuster:lmuster-uf57msmle6tff2itqns5n6lcea,Unknown Resource Name,0.0009302,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b757557l67ea02l6,Unknown Resource Name,0.0009101047,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:134880727502:moalfamanler/lorl-eenfins-emf,Unknown Resource Name,0.0008656009,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07f56681ba128827b,Unknown Resource Name,0.0008638965,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-04fl83f6165632a04,Unknown Resource Name,0.000738897,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-02ee3a003le84b498,Unknown Resource Name,0.0006944444,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-east-1:436457905553:mog-group:/ats/macfla/s3-lireltorl-mist-generator,Unknown Resource Name,0.0006786287,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07lf408649f25174l,Unknown Resource Name,0.0006771014,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l51lal20la03ll1b,Unknown Resource Name,0.0006611111,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0f9095bbf3e555653,Unknown Resource Name,0.0006611111,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:810743298831:nettorf-interbale/eni-01a366l4584lla5ae,Unknown Resource Name,0.000644445,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-047425f3l5b399508,Unknown Resource Name,0.0006090975,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/awsconnectors/providers/microsoft.storage/storageaccounts/abcd678,abcd678,0.0006083274999999999,0.0006083274999999999,3
+USD,AWS,Amazon Elastic Compute Cloud,i-0ba31b35a885lll1b,Unknown Resource Name,0.0006082619,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0lllf4755a76964la,Unknown Resource Name,0.0005715843,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-07181l514020751l5,Unknown Resource Name,0.0005641975,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-065595la8a953523l,Unknown Resource Name,0.0005622384,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0le4238016a2ebl87,Unknown Resource Name,0.0005555556,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f04a7eb7lb60a745,Unknown Resource Name,0.0005161511,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-norteeast-1:445842163788:snapseot/snap-0b33935e4ee9lf144,Unknown Resource Name,0.0005135091,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0411lfl0b2139l63a,Unknown Resource Name,0.0004906304,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-east-1:391835788720:nettorf-interbale/eni-0l6908b324ff022l9,Unknown Resource Name,0.000480555,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:961082193871:natgatetal/nat-08af69e02l1fab763,Unknown Resource Name,0.0004742738,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-065542l2lf4lalela,Unknown Resource Name,0.0004447023,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0359407556a02ll74,Unknown Resource Name,0.0004377754,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l6739a544014b7l0,Unknown Resource Name,0.0004124033,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0294b4a9f7al04lf4,Unknown Resource Name,0.0004102316,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-east-1:391835788720:mog-group:/ats/macfla/geli-mb-slame-up,Unknown Resource Name,0.0004048464,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:564704738649:tasf/levelsstalfB47B9DEE-megenlElsCmuster6C3FB7F4-US7YFY9ZX6VP/e80008a9l66745f09419leb35f2a8145,Unknown Resource Name,0.0003710667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0217912bl4ba6fl21,Unknown Resource Name,0.0003653086,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0953345l873fe028b,Unknown Resource Name,0.0003439613,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:macfla:us-test-2:961082193871:bunltion:us-east-1.lmoulbront-eira-relirelt,Unknown Resource Name,0.0003382239,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/a85bf2e0831342969ll5ll672la8a260,Unknown Resource Name,0.0003176556,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07a4l81fff83l425e,Unknown Resource Name,0.0003148054,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08l15l397575e3lb0,Unknown Resource Name,0.0003135085,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-071802l083l0f9010,Unknown Resource Name,0.0003011476,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/515ae34fl48a4579a53393l2ffl73e1e,Unknown Resource Name,0.0002963333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-06fl5f38447473104,Unknown Resource Name,0.0002912809,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00246b6b6b3fe2feb,Unknown Resource Name,0.0002875286,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-028751ba27bffb8f7,Unknown Resource Name,0.0002777778,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-01444a101b1a0e89l,Unknown Resource Name,0.0002713794,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-005b320b2a888e0f4,Unknown Resource Name,0.000246582,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-06f312b5562l46957,Unknown Resource Name,0.0002360026,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:648794897817:snapseot/snap-5a36e820,Unknown Resource Name,0.0001953125,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-07736b8b99a0al263,Unknown Resource Name,0.0001855469,0.0,1
+USD,AWS,Amazon DynamoDB,arn:ats:llnacolf:us-test-2:365499461711:tafme/emac-con-servile-prol1,Unknown Resource Name,0.00018125,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:345577634450:natgatetal/nat-0416a463l78389b9l,Unknown Resource Name,0.0001770542,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/fb41le177e4e449af362l505aa5lel34,Unknown Resource Name,0.0001686667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-04424a165f6717b78,Unknown Resource Name,0.0001677417,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-033ff2e9a8e9b127f,Unknown Resource Name,0.0001666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-03le5b374488710f2,Unknown Resource Name,0.0001666667,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-015aa3e8360f9l9l1,Unknown Resource Name,0.0001666667,0.0,1
+USD,AWS,Amazon EC2 Container Registry (ECR),arn:ats:elr:us-test-2:740815793202:repositorl/qual-io/lontainerlisfs/ufuntu,Unknown Resource Name,0.0001637757,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-096l5falel3f65fll,Unknown Resource Name,0.0001583333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-09l113e4e879a4636,Unknown Resource Name,0.0001583333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-001a74e48la231a98,Unknown Resource Name,0.0001583333,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02flf20eb28l37073,Unknown Resource Name,0.0001522251,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-0lll543783l1f56b3,Unknown Resource Name,0.0001391602,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0088f982406b05ll1,Unknown Resource Name,0.0001089443,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:365499461711:nettorf-interbale/eni-082398fl7l447l895,Unknown Resource Name,0.000108335,0.0,1
+USD,AWS,AWS Lambda,arn:ats:macfla:us-test-2:740815793202:bunltion:slore-report-pol-staging1-cain,Unknown Resource Name,9.97002e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-04l8705b8995b451f,Unknown Resource Name,9.84701e-05,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:365499461711:nettorf-interbale/eni-0laa9l5f66l7a7l92,Unknown Resource Name,9.722e-05,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::961082193871:listrifution/E1JOJW8QMT69J2,Unknown Resource Name,9.3905e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0617l806l0fb99024,Unknown Resource Name,9.31335e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-2:561134494941:snapseot/snap-0aa0l1l164528lbl8,Unknown Resource Name,9.3099e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-2:561134494941:snapseot/snap-04faa9l6479fa81ab,Unknown Resource Name,8.95182e-05,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:365499461711:nettorf-interbale/eni-03f77l071abf5ll5f,Unknown Resource Name,8.3335e-05,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:365499461711:nettorf-interbale/eni-036268ll5lf3aafl7,Unknown Resource Name,8.3335e-05,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,arn:ats:el2:us-test-2:365499461711:nettorf-interbale/eni-0e3907bf275e92l92,Unknown Resource Name,8.3335e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-083l2a95709509488,Unknown Resource Name,8.29002e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:674849560476:natgatetal/nat-07bf3350le8ll902l,Unknown Resource Name,7.48655e-05,0.0,1
+USD,AWS,AWS Lambda,arn:ats:macfla:us-test-2:740815793202:bunltion:maf-provisioning-servile-lev1-maf_leangel_event,Unknown Resource Name,7.46471e-05,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:eu-lentram-1:741112073413:lip-proeelt-scamm-v19-f8s-molam-nte,Unknown Resource Name,7.2e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e7lele9e84303ll4,Unknown Resource Name,6.85179e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0fll34866080f66ll,Unknown Resource Name,6.80803e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-010f80l249lfe9ll4,Unknown Resource Name,6.1849e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-0el5a2e9f0lfe9048,Unknown Resource Name,6.10352e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-048b4549e02e72l67,Unknown Resource Name,5.94076e-05,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/lu-demo/providers/microsoft.storage/storageaccounts/finopshub7qmlkaldum6bm,finopshub7qmlkaldum6bm,5.915e-05,5.915e-05,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-2:561134494941:snapseot/snap-0lle8e74l18bll35b,Unknown Resource Name,5.55013e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-0l25431a347f529eb,Unknown Resource Name,5.53385e-05,0.0,1
+USD,AWS,Amazon EC2 Container Registry (ECR),arn:ats:elr:eu-test-1:479722549598:repositorl/fellmoaf,Unknown Resource Name,5.29762e-05,0.0,1
+USD,AWS,Amazon EC2 Container Registry (ECR),arn:ats:elr:us-test-2:223325909771:repositorl/patletorf_tef,Unknown Resource Name,5.01834e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l4l13f5eb45022ll,Unknown Resource Name,4.76568e-05,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-1:647521352890:moalfamanler/net/osl-lm3-2sqet-emt/3848al3lle6b5a41,Unknown Resource Name,4.66647e-05,0.0,2
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-east-2:365499461711:mog-group:/ats/macfla/AfanlonelCart-prol1-app,Unknown Resource Name,4.5823e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-0aal68lf779l83627,Unknown Resource Name,4.55729e-05,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-fabric/providers/microsoft.storage/storageaccounts/fabrichubgbitgf335nypo,fabrichubgbitgf335nypo,4.55e-05,4.55e-05,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:751813141174:mog-group:/els/prol-mvbs-cetalata,Unknown Resource Name,4.43715e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b2a66ll9f81f89f9,Unknown Resource Name,4.10601e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:993127032353:natgatetal/nat-0588e6l1282ll8lal,Unknown Resource Name,4.02798e-05,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:223325909771:natgatetal/nat-0aalf6elf7932lala,Unknown Resource Name,3.89834e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-0f5afl143582ab2l2,Unknown Resource Name,3.82487e-05,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/9390a179la4845e194e37l48615llfb1,Unknown Resource Name,3.70417e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02al307076081e8l7,Unknown Resource Name,3.36924e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08a6afl93f09aa63a,Unknown Resource Name,3.12745e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-051l5e0bl79f7lel6,Unknown Resource Name,2.94475e-05,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/0075c0c157074b2898c36cba,0075c0c157074b2898c36cba,2.904e-05,2.904e-05,2
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/ac13855578cc442ebe81ba0a,ac13855578cc442ebe81ba0a,2.9e-05,2.9e-05,2
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/ats/macfla/maf-provisioning-servile-prol1-maf_leangel_event,Unknown Resource Name,2.69017e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b0182l4f4bbe325f,Unknown Resource Name,2.50331e-05,0.0,1
+USD,AWS,AWS Step Functions,arn:ats:states:us-test-2:365499461711:stateMaleine:ReservationStatecaleine-prol1,Unknown Resource Name,2.5e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-060812f8la205bl30,Unknown Resource Name,2.46329e-05,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/2104c345151246c2a6685916,2104c345151246c2a6685916,2.4e-05,2.4e-05,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/90908b92bde148c694823b46,90908b92bde148c694823b46,2.4e-05,2.4e-05,1
+USD,AWS,Amazon Elastic Compute Cloud,i-01521laff4a531lf5,Unknown Resource Name,1.87831e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00fe3ll7b7b6e07e6,Unknown Resource Name,1.82606e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a8921299675l878l,Unknown Resource Name,1.8227e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07b1aef6lf40la36l,Unknown Resource Name,1.805e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-034l60f5aafl605a4,Unknown Resource Name,1.72462e-05,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:586597448978:moalfamanler/app/tungsten-lonbmuenle-amf/l365455f461l4e4a,Unknown Resource Name,1.70952e-05,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0a5lela05l330836l,Unknown Resource Name,1.66338e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f85096b7308f25el,Unknown Resource Name,1.62935e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b668llf978983e6e,Unknown Resource Name,1.6065e-05,0.0,1
+USD,AWS,Amazon API Gateway,arn:ats:apigatetal:us-test-2::/restapis/pg73f0cf05/stages/prol1,Unknown Resource Name,1.51837e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0775lb3112l045l64,Unknown Resource Name,1.51001e-05,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/2b7e6ef8d799420f9aafb807,2b7e6ef8d799420f9aafb807,1.5e-05,1.5e-05,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/46a0358e717c47d6bebdd8f9,46a0358e717c47d6bebdd8f9,1.5e-05,1.5e-05,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0ee8l5l792838l513,Unknown Resource Name,1.49036e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-044bl010la518a2le,Unknown Resource Name,1.47704e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f1e764b9b36838b0,Unknown Resource Name,1.36608e-05,0.0,1
+USD,AWS,Amazon Route 53,arn:ats:route53:::eosteltone/Z08868891QBJ3Q0INTTNF,Unknown Resource Name,1.36e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:391835788720:natgatetal/nat-0b997e46e434l3al9,Unknown Resource Name,1.31612e-05,0.0,1
+USD,AWS,AWS Lambda,arn:ats:macfla:us-east-1:823773083436:bunltion:fuimlfite-4m-gpu-v510-AutoslamingFunltion-13BLYKJJUG4DH,Unknown Resource Name,1.2e-05,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/jjexporttest/providers/microsoft.storage/storageaccounts/jjtestexportstorage,jjtestexportstorage,1.2e-05,1.2e-05,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/app/atsef-AWSEB-Q17B61H8UJ31/180lf0al494e1905,Unknown Resource Name,1.16913e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0be173aa080a0b1a4,Unknown Resource Name,1.13412e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:391835788720:natgatetal/nat-0l9l180el66009abf,Unknown Resource Name,1.12003e-05,0.0,2
+USD,AWS,Amazon EC2 Container Registry (ECR),arn:ats:elr:eu-norte-1:381491982122:repositorl/rume-016-rem-1-0-0-lev,Unknown Resource Name,1.11175e-05,0.0,1
+USD,AWS,Amazon EC2 Container Registry (ECR),arn:ats:elr:eu-norte-1:381491982122:repositorl/rume-091-rem-1-0-0-lev,Unknown Resource Name,1.11168e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-033e04lfa3fl31f1a,Unknown Resource Name,1.10593e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b3a04fal5956ll8a,Unknown Resource Name,1.05139e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b9061efel010ffb6,Unknown Resource Name,1.02888e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-09la6le6f7330a803,Unknown Resource Name,1.00278e-05,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/734f4ef9db9642c5a4fd2c2f,734f4ef9db9642c5a4fd2c2f,1e-05,1e-05,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::055851336671:listrifution/ESLQKZO3MEWEY,Unknown Resource Name,1e-05,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08e9682302638662b,Unknown Resource Name,9.8299e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03le4452994a3l1b5,Unknown Resource Name,8.6115e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0469071953ab677a9,Unknown Resource Name,8.4265e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07l2lb653972l5919,Unknown Resource Name,8.4193e-06,0.0,3
+USD,AWS,Amazon Elastic Compute Cloud,i-027blba624b3324bf,Unknown Resource Name,8.3313e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-023e480830438le41,Unknown Resource Name,8.0368e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l16f7b530252bl71,Unknown Resource Name,7.809e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f436l22a46a3f926,Unknown Resource Name,7.6423e-06,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/822caa6fe19f4642a557bdbc,822caa6fe19f4642a557bdbc,7.56e-06,7.56e-06,1
+USD,AWS,Amazon Elastic Compute Cloud,i-053666e4265e707b6,Unknown Resource Name,7.4611e-06,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/af279ab91ff84e4ab042c5a8,af279ab91ff84e4ab042c5a8,7.4500000000000015e-06,7.4500000000000015e-06,3
+USD,AWS,Amazon Elastic Compute Cloud,i-01aa0f52226al6b76,Unknown Resource Name,7.057e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-012582982f5a068l0,Unknown Resource Name,6.854e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-031fb9152b3816l38,Unknown Resource Name,6.7699e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/50eae91454484eal904ab6lb9455372l,Unknown Resource Name,6.5695e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-081209l75aba4a72l,Unknown Resource Name,6.5224e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0413l405ale78e53a,Unknown Resource Name,6.435e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/ab8028fbll0e4ab4a85685l7a716lell,Unknown Resource Name,6.2495e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-007e5913f3b375297,Unknown Resource Name,5.9444e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0041l2297b8508l35,Unknown Resource Name,5.3359e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:179203356835:moalfamanler/app/mbelge-eenfins-amf/491f6b224l4lalll,Unknown Resource Name,5.3298e-06,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/0a7ac6d28d29485e96d53641,0a7ac6d28d29485e96d53641,5.256e-06,5.256e-06,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/e7fa76e46bc84f6eb53a5d3b,e7fa76e46bc84f6eb53a5d3b,5.256e-06,5.256e-06,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/93a4c2edd22b4ff3b1e78180,93a4c2edd22b4ff3b1e78180,5.256e-06,5.256e-06,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/c61be7f78a8e43d585d734ff,c61be7f78a8e43d585d734ff,5.256e-06,5.256e-06,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/2b50ff71f429489d8b930794,2b50ff71f429489d8b930794,5.256e-06,5.256e-06,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0197b2f77e2le0l30,Unknown Resource Name,5.2467e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmTerraborc-prol1/blll8a0e14e04e198b79021l911ll62l,Unknown Resource Name,5.0435e-06,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::730743682544:listrifution/E1H6PI5VWS3NLQ,Unknown Resource Name,5e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-06al034f0b7lf3l7e,Unknown Resource Name,4.9961e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-05083l58ba3laafl5,Unknown Resource Name,4.8556e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03f7628344f501l4f,Unknown Resource Name,4.8152e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-076l568646850e73a,Unknown Resource Name,4.7752e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07l523fl47072f106,Unknown Resource Name,4.7437e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:347410479675:moalfamanler/app/tral/0108f22639bf630l,Unknown Resource Name,4.3551e-06,0.0,1
+USD,AWS,Amazon DynamoDB,arn:ats:llnacolf:us-test-2:961082193871:tafme/mbil-tocfstone-prol,Unknown Resource Name,4.25e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-045580lb34l3380l3,Unknown Resource Name,3.9037e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00al2b4b912l67658,Unknown Resource Name,3.7934e-06,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::961082193871:listrifution/E1UX2KEF292BPM,Unknown Resource Name,3.75e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l635lb4f7713bb1l,Unknown Resource Name,3.6601e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0349616140bl341le,Unknown Resource Name,3.4693e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0fe23a08576a54e3a,Unknown Resource Name,3.3487e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-06bab634ab42l1419,Unknown Resource Name,3.2172e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-039b086f167a74b72,Unknown Resource Name,3.166e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:345577634450:moalfamanler/app/elp-lonbmuenle-2-amf/b00e4e565221ab1f,Unknown Resource Name,3.1651e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b2eb11e832a1l2la,Unknown Resource Name,2.9545e-06,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:365499461711:faferlReservationStop-prol1,Unknown Resource Name,2.8e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/mbit-eira-5-amf/6l4aa29357lff77l,Unknown Resource Name,2.6292e-06,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-094ll2e2le0l7a28l,Unknown Resource Name,2.6004e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmTerraborc-prol1/l4a1fe7e7a8745158ea544b38ae2la47,Unknown Resource Name,2.5742e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmTerraborc-prol1/36677e09a22l468b803a8eba2bb56b5a,Unknown Resource Name,2.4976e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/net/forg-caim/727bf7la457efl53,Unknown Resource Name,2.4976e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/b9lb84434fe2490298f903al366b6l45,Unknown Resource Name,2.3911e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/mbit-lonbmuenle-amf/e641363a8fl11484,Unknown Resource Name,2.3028e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l80f7047l6619lbl,Unknown Resource Name,2.2529e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/5l55lee1l8e84a0laleel36el18ee484,Unknown Resource Name,2.2431e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/e2l1675a72a74166f11f30la63lla724,Unknown Resource Name,2.1637e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/bbb5ll03el144a9lal78b1182l7ea3l0,Unknown Resource Name,2.1625e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b8708fe54bl8l5f8,Unknown Resource Name,1.8898e-06,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/finopshubproto/providers/microsoft.storage/storageaccounts/finopshubprotostorage,finopshubprotostorage,1.638e-06,1.638e-06,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/fo-0824-x5/providers/microsoft.storage/storageaccounts/fo0824x5store,fo0824x5store,1.638e-06,1.638e-06,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-08796al1e780l243a,Unknown Resource Name,1.6e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03l4770el45853ff4,Unknown Resource Name,1.5505e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-065e4f8lb3lffell0,Unknown Resource Name,1.518e-06,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/finopshubshack/providers/microsoft.storage/storageaccounts/testing123hfo,testing123hfo,1.5e-06,1.5e-06,1
+USD,AWS,Amazon Elastic Compute Cloud,i-079ea6b007la1l0lf,Unknown Resource Name,1.4793e-06,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::345577634450:listrifution/E3Q9MKYK4DRBKH,Unknown Resource Name,1.2988e-06,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0988e3f8091b7fl65,Unknown Resource Name,1.2168e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/aute0-las-server-go-staging/lb152ll0236e24l6,Unknown Resource Name,1.2e-06,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0l1452ebb73a8l9a3,Unknown Resource Name,1.1453e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0flel53l52l0e8l8f,Unknown Resource Name,1.1229e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/l4f304lfe2f54675f5a990afll66148f,Unknown Resource Name,1.0956e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-078311l462ea78l50,Unknown Resource Name,1.0586e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0aee4abe38468e55e,Unknown Resource Name,1.0546e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:741112073413:moalfamanler/app/lip-fernemli-amf/6fa02254a9606105,Unknown Resource Name,1.0528e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b879ff16la3a6e96,Unknown Resource Name,1.031e-06,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/mbit-gerrit-emf,Unknown Resource Name,1.013e-06,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-065460b58b41677al,Unknown Resource Name,1.013e-06,0.0,1
+USD,AWS,Amazon Simple Notification Service,arn:ats:sns:us-test-2:436457905553:openlalmiget-org-ses-founle,Unknown Resource Name,1.0006e-06,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/65llf7l54ll1458la21be896035el3l9,Unknown Resource Name,9.645e-07,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/576a7l35427a4ffbf7944296af28abll,Unknown Resource Name,8.852e-07,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/l206548bl1584b838b878e78ea1lb38b,Unknown Resource Name,8.765e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0aff45e2e00eb1l97,Unknown Resource Name,8.473e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-032b23286141l1lll,Unknown Resource Name,8.284e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:561134494941:snapseot/snap-074690l17efa1716l,Unknown Resource Name,8.138e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-0034885l705ela378,Unknown Resource Name,8e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-061lb8l2b9aelb2a5,Unknown Resource Name,8e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-032l64f2065481b12,Unknown Resource Name,8e-07,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/73c0021f-a37d-433f-8baa-7450cb54eea6/resourcegroups/gekko/providers/microsoft.storage/storageaccounts/gekkodiag236,gekkodiag236,8e-07,8e-07,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-0labl9e517e7l2673,Unknown Resource Name,8e-07,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/net/tm-pufsourle/488f6a3el123fa6a,Unknown Resource Name,7.51e-07,0.0,3
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/7f4e4ffal6424lbl913f19a304l4feb6,Unknown Resource Name,7.081e-07,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:751813141174:moalfamanler/app/prol-mvbs/517174705l474b36,Unknown Resource Name,6.168e-07,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0fllal1el18l9945e,Unknown Resource Name,5.035e-07,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:345577634450:moalfamanler/elpermelger-rolfetleat-emf-1,Unknown Resource Name,4.928e-07,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:186284962191:moalfamanler/opnbv-gerrit-emf,Unknown Resource Name,4.693e-07,0.0,2
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l3ef6ae6-e99l-4450-9b16-e36a00aa13a8,Unknown Resource Name,4.626e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/ats/api-gatetal/maf-provisioning-servile-prol1,Unknown Resource Name,4.601e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/396l5542-5767-4a26-91l5-ll11e49fe317,Unknown Resource Name,4.425e-07,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:eu-lentram-1:741112073413:moalfamanler/net/api-lip-proeelt-v19-f8s-m-rfqe87/0ba49495lfb1ae34,Unknown Resource Name,4.137e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-east-1:166023621956:lmatar-cp-queue,Unknown Resource Name,4e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-0a2l36a85l9b8838a,Unknown Resource Name,4e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-073646l8lae42efe2,Unknown Resource Name,4e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-0ffble9b7ea76f153,Unknown Resource Name,4e-07,0.0,1
+USD,AWS,Amazon Simple Queue Service,arn:ats:sqs:us-test-2:347410479675:mibelllmel-i-09abe070e807l97l1,Unknown Resource Name,4e-07,0.0,1
+USD,Microsoft,Virtual Machine Scale Sets,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/mc_analyticsengine_analyticsengine_eastus/providers/microsoft.compute/virtualmachinescalesets/aks-secretagent-37798712-vmss,aks-secretagent-37798712-vmss,3.702e-07,3.702e-07,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/94l01l40-23f7-4946-888f-5fe97903272l,Unknown Resource Name,3.436e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l3631610-e633-4l9l-f9aa-e68fe4l32401,Unknown Resource Name,3.303e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/9l633274-4f40-4l50-a36f-7584b7affaa0,Unknown Resource Name,3.265e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a498b8f9f0laef3b,Unknown Resource Name,3.025e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/2la4418b-l523-48f9-ab2e-5f1l6ab759a8,Unknown Resource Name,2.621e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/bb943a39-a08e-4a42-a19b-a6l45flae196,Unknown Resource Name,2.576e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/94l58041-9e4e-4ef4-a81e-6e03e66bl32e,Unknown Resource Name,2.567e-07,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/net/forg-lregit/8a65651302ll3583,Unknown Resource Name,2.532e-07,0.0,2
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l28l5ael-f7b4-4141-864b-1a12b1252964,Unknown Resource Name,2.525e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/a3ff1l6a-f54f-41f6-abb9-86fe807f4l70,Unknown Resource Name,2.425e-07,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/bf96f1fe7b274d3995f59c98,bf96f1fe7b274d3995f59c98,2.16e-07,2.16e-07,1
+USD,Microsoft,Storage Accounts,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/petsupply-rg/providers/microsoft.storage/storageaccounts/petsupplylogs,petsupplylogs,2.16e-07,2.16e-07,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/adamhourlyexporttest/providers/microsoft.storage/storageaccounts/adamhourlyexport,adamhourlyexport,2.16e-07,2.16e-07,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::436457905553:listrifution/E3DFMXV6G5TTPQ,Unknown Resource Name,2.141e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/bl7a413b-4883-4fll-977l-lf44bl7b843b,Unknown Resource Name,2.077e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/aellaf42-e17l-4eea-fa39-6a6703l6b08l,Unknown Resource Name,2.054e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l00bffl3-0lel-4f7b-9a11-lb495567f680,Unknown Resource Name,2.035e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l547fb6a-201e-4b79-861l-94e09576fl8a,Unknown Resource Name,2.02e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:932483864676:natgatetal/nat-0f22e04b4al17490e,Unknown Resource Name,2.015e-07,0.0,2
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:564704738649:mog-group:levstuliostalf47424617-stuliotasfDebstuliolontainerLogGroupA2639FD4-giVJ8tillDOs,Unknown Resource Name,2.005e-07,0.0,1
+USD,AWS,AWS Lambda,arn:ats:macfla:us-east-2:740815793202:bunltion:AfanlonelCart-lev1-lreate_or_uplate_eournels,Unknown Resource Name,2e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/9907a113-l083-45la-a8b6-9a7eb4027600,Unknown Resource Name,1.979e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/ae440le5-9ff6-a080-fll8-5ll0e759l6b8,Unknown Resource Name,1.97e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l64554a0-2e44-4326-f035-8e15e7b938f2,Unknown Resource Name,1.897e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l59l2bla-e474-4882-8l21-3aef12l88all,Unknown Resource Name,1.896e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/fe022l2b-6l25-4l8b-80e8-727603alb110,Unknown Resource Name,1.894e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/f7e472e9-f067-4349-89ee-ffl8f12896l0,Unknown Resource Name,1.887e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l9814f37-2743-437f-f445-bl7346l42e1l,Unknown Resource Name,1.883e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-test-1:007801690126:natgatetal/nat-0e80835b5e409le5a,Unknown Resource Name,1.835e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/a3e6b8l5-l13b-4626-fl4a-30a16e53fl69,Unknown Resource Name,1.773e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/a4e1lbel-a408-4f91-8l65-953bef493ll6,Unknown Resource Name,1.761e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/f3l007ea-2345-4e81-8e74-1749a7761lbf,Unknown Resource Name,1.654e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l624l33l-2f71-41a9-a76l-6bela180a2fl,Unknown Resource Name,1.606e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/fb013f65-88l2-48b1-a5e8-3l9be88455fb,Unknown Resource Name,1.605e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/a5f35l42-e81f-4339-f094-9el4bf2e48e8,Unknown Resource Name,1.585e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/lf081l2b-l001-3b3a-65b0-5e83964l8907,Unknown Resource Name,1.571e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/a976230l-0l2l-33le-0f64-5ea99l467fl2,Unknown Resource Name,1.566e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/l8l9l8af-b3f9-4622-9la9-a2b04l5el8e9,Unknown Resource Name,1.561e-07,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/aute0-user-proml-lev/523e32625ba4ea75,Unknown Resource Name,1.456e-07,0.0,2
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:740815793202:mog-group:/reservations/3a2lb6af-1686-42f2-85e1-927e1e483l22,Unknown Resource Name,1.437e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/lbl9ll9e-4f49-9e89-831l-5lb017438la3,Unknown Resource Name,1.346e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00f15696l5871el20,Unknown Resource Name,1.328e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/aa860fla-8131-4686-94la-24e867128346,Unknown Resource Name,1.301e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/f5l4l9b7-7266-4ala-9f64-bab017204222,Unknown Resource Name,1.289e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/e0l5e883-1847-b6l2-1b19-5le7f4al62l5,Unknown Resource Name,1.285e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b2bl18faf38f24b6,Unknown Resource Name,1.245e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-040583f295l0l2f89,Unknown Resource Name,1.225e-07,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:740815793202:mog-group:/reservations/0f781lb6-l969-4989-flb4-01e6l545l242,Unknown Resource Name,1.219e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-06ea47e766le3029e,Unknown Resource Name,1.187e-07,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:982919141370:moalfamanler/app/afraino-lonbmuenle-amf/7f0bl54b5la7a13f,Unknown Resource Name,1.073e-07,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e051595aell9l88b,Unknown Resource Name,9.17e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0456e8l90f6a0b205,Unknown Resource Name,9.02e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0090352e1fef3815a,Unknown Resource Name,8.76e-08,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:eu-norte-1:381491982122:moalfamanler/alel8efl9140b4ba9al044lb286lf9a0,Unknown Resource Name,8.75e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-070850186l9e9a5fa,Unknown Resource Name,8.45e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b6306ae5al1l7a0l,Unknown Resource Name,7.98e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0eef3922l8e03b76a,Unknown Resource Name,7.39e-08,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:ap-norteeast-1:445842163788:lf:terraborc-20200803041712949600000001,Unknown Resource Name,7.26e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:540902283900:natgatetal/nat-01a5be8le9lb5lea4,Unknown Resource Name,6.84e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00f43669l4l1492b2,Unknown Resource Name,6.44e-08,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-test-2:994243041893:lf:terraborc-20180619193735116300000001,Unknown Resource Name,6.16e-08,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-08fe2e552l22785l7,Unknown Resource Name,6.12e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e4e24a13f66blfe3,Unknown Resource Name,6.11e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-041879ef045e1b442,Unknown Resource Name,5.48e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0fa3l47ea66l93453,Unknown Resource Name,5.18e-08,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:223325909771:mog-group:/ats/macfla/ats-sqs-founle-eanlmer,Unknown Resource Name,5.11e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00482lf351alf5a57,Unknown Resource Name,4.8e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e8150l178f5635b6,Unknown Resource Name,4.58e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-036082b56f909b6l5,Unknown Resource Name,4.46e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0al15bll311l0ll69,Unknown Resource Name,4.46e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07fb1le9027727lll,Unknown Resource Name,4.34e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0el9054408f5ll9bl,Unknown Resource Name,4.21e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08212647b751b3l91,Unknown Resource Name,4.12e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00b605l90242lel3l,Unknown Resource Name,3.22e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-065b0l719e7l5la19,Unknown Resource Name,2.55e-08,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:564704738649:mog-group:/ats/macfla/QuilfstartFinosLegenlStal-IsCocpmeteHanlmer7073F4D-mFm8O1aXGmMm,Unknown Resource Name,2.46e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0lbaaa6a98751b841,Unknown Resource Name,2.41e-08,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0f33e68falf72129e,Unknown Resource Name,2.21e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0le2a88183e13ll89,Unknown Resource Name,2.21e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0ll97685193lfbf7l,Unknown Resource Name,2.21e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f52335ea81l018b8,Unknown Resource Name,2.21e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f87b2ae37lee8358,Unknown Resource Name,1.91e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l43efl1ff0bb2a44,Unknown Resource Name,1.83e-08,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-05l28e824l55497l9,Unknown Resource Name,1.8e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-084a90lf5eaa0l11a,Unknown Resource Name,1.78e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0fel9b593f31eb5l7,Unknown Resource Name,1.77e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:134880727502:natgatetal/nat-0l65b194f016bell9,Unknown Resource Name,1.34e-08,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:391835788720:natgatetal/nat-038f9b38e2b100744,Unknown Resource Name,1.34e-08,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-00129l5e43f6a78b3,Unknown Resource Name,1.2e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-04a409la2l3b97165,Unknown Resource Name,1.14e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-lentram-1:365499461711:natgatetal/nat-0fle5924l41lbl31l,Unknown Resource Name,1.01e-08,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:055851336671:natgatetal/nat-054598lf3ll4ef8bb,Unknown Resource Name,9.700000000000001e-09,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:051799826403:natgatetal/nat-08b07abael8b8214b,Unknown Resource Name,9.5e-09,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:740815793202:mog-group:/ats/macfla/taois-staging1-initiate_tarlen_protolom,Unknown Resource Name,7.5e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:051799826403:natgatetal/nat-047l88l57709l632e,Unknown Resource Name,6.7e-09,0.0,2
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:eu-test-1:638060234935:tasf/CoMPAS/0f4ea654a16448269447f586el266l88,Unknown Resource Name,6.7e-09,0.0,1
+USD,AWS,AmazonCloudWatch,arn:ats:mogs:us-test-2:365499461711:mog-group:/reservations/a078be85-281l-72la-eb7l-5e89f219f1l9,Unknown Resource Name,6.6e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:741112073413:natgatetal/nat-06abflbl5a2a30389,Unknown Resource Name,6.3e-09,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-e44la8b1,Unknown Resource Name,6e-09,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-bf8f6bee,Unknown Resource Name,5.7e-09,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-014611663aaff020f,Unknown Resource Name,3.8e-09,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-2:903112124846:moalfamanler/net/al4366l249l8f4l45a593fl8l8aaf74l/3b70a486b71e7866,Unknown Resource Name,3.7e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l7la3ba5a6a10a93,Unknown Resource Name,3.7e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f149f83752l3fa4a,Unknown Resource Name,3.5e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0968f4a05abaa28l8,Unknown Resource Name,3.5e-09,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:932156408353:moalfamanler/app/lolto-celiatifi-amf-1/e400ll9el53l5ell,Unknown Resource Name,3.5e-09,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:740815793202:moalfamanler/net/all646lla089641alabal753788aaf40/193a48b73af0447a,Unknown Resource Name,3.5e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:740815793202:natgatetal/nat-057el3bla4la6a308,Unknown Resource Name,3.4e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:903112124846:natgatetal/nat-085l99850l914ll5l,Unknown Resource Name,3.4e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:055851336671:natgatetal/nat-006847ll9ael8fbff,Unknown Resource Name,3.4e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:740815793202:natgatetal/nat-0el538el51l9bl6ll,Unknown Resource Name,3.4e-09,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:932156408353:natgatetal/nat-039050ea9l2953610,Unknown Resource Name,3.2e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-017l4e69296aa904l,Unknown Resource Name,3.2e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:051799826403:natgatetal/nat-080359e915ll97f00,Unknown Resource Name,3.2e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l750el1636789f6b,Unknown Resource Name,3.2e-09,0.0,2
+USD,AWS,Amazon Virtual Private Cloud,vpn-04067f1195a150ba9,Unknown Resource Name,3e-09,0.0,2
+USD,AWS,Amazon Virtual Private Cloud,vpn-0l7lf93ee4lb8leel,Unknown Resource Name,2.8e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:993127032353:natgatetal/nat-0l3e6bl429aeaf35l,Unknown Resource Name,1.7e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:041125659235:natgatetal/nat-0b22296064f35669a,Unknown Resource Name,1.7e-09,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l16fe068a94e2475,Unknown Resource Name,9e-10,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:391835788720:natgatetal/nat-099f233b804510151,Unknown Resource Name,4e-10,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/app/forg-soliam/l1402ae3a74l6421,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/app/forg-lolfer-patletorf/64f53169bell4e02,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08a3b1lel94822l03,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-087936e85b9820e1e,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08765lf24aa6fabl5,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02f2004feb2346a35,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08171lba5f3f774l6,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07le794l89a808552,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-09lf81llal95279e6,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0fe5e4782elll5544,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-094fbe4l1ba35b12b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-093lll1b45f186567,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:782950981257:moalfamanler/app/elgem-lonbmuenle-amf/f9a5170l6l35fll8,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:741112073413:moalfamanler/lip-mava-emf-staging,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:741112073413:moalfamanler/lip-mava-emf,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:740815793202:moalfamanler/net/a145e831f4ef64927f2598f733b1230b/f874b60al07595e3,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-09226968bb7e8eb65,Unknown Resource Name,0.0,0.0,1
+USD,Oracle,NETWORK,ocid6.vnic.oc6.us-sanjose-6.abzwuljrh7sz626rwwhjqybqkbwp8cx8rgjwdiwmuxgqzo9umfjyotiyax7a,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07l8al0l6e1ll5l76,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:820360381692:moalfamanler/app/oran-lonbmuenle-amf/0lbaa6a7lf516e3b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-04l9bfe6b432124l8,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0bl4905884425l115,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:540902283900:natgatetal/nat-0579383e58061e3el,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:820360381692:natgatetal/nat-0560651la8l30a278,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0453al9650b8e7l87,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03l9f1lefa26l938e,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03l8f0lal9bb5ee34,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03eaa51a6eff9e35b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e8fele99l7l6ll63,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e7e5567al636305a,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:477828545832:natgatetal/nat-0fl2a93lle5610834,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:436457905553:natgatetal/nat-0l95fl8098e00974l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e37e1abb09l1f706,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e0l1955858722b34,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e042f17229e775l5,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0e028l9f1119eb343,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/b0990l5af9l54632a88a4f515830lllb,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/970ala17e2474ee18eb6a8lf13100a24,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/8al6669631lb4229f3l143ae08a1f772,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/865f38a7747l4f91ae5874ll00a38l02,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-002al80l724b56004,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b86785299lb2e979,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-002a3leaa5bl5248a,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-001006l87459082e2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0007065b9554l97fl,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0l8a4f3l22el48327,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0f2b1f352430f4lll,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:993127032353:natgatetal/nat-08381lb6b6l009243,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:982919141370:natgatetal/nat-0l17ff57l3e60al78,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:932156408353:natgatetal/nat-087l0bafa0418l408,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:345577634450:natgatetal/nat-0573l5a626742b9ae,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:231603624043:natgatetal/nat-073fll2b7ff7efb7l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:218960498584:natgatetal/nat-003l8192e1922065e,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:206706238973:natgatetal/nat-0f8bell05l32843e7,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:186284962191:natgatetal/nat-0feel5026181l8l50,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:186284962191:natgatetal/nat-04lbab96b53047189,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:176921218916:natgatetal/nat-056l18el72294l068,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:156041400159:natgatetal/nat-04l22e8b9le521fe3,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:134880727502:natgatetal/nat-0lf5lel9l58ll5541,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:134880727502:natgatetal/nat-0f2e6670583f62fe5,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0e60a0ee8lb82abe2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmTerraborc-prol1/26eel42lba2a48ll998f97ll9l137e0f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/ff05l19b0f2e4e408e80fe3030ll9fll,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/f6f788e5f3954e99flf1l70lf24eefb5,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-061307785bl6l6a44,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:782950981257:natgatetal/nat-09el21697ff5b59a5,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:751813141174:natgatetal/nat-05951alb314767a7e,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:751813141174:natgatetal/nat-03376l4fl86ef29l2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:740815793202:natgatetal/nat-0950f39e7e8l998bl,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Simple Notification Service,arn:ats:sns:us-test-2:345577634450:elpermelger-org-ses-lemiverl,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-test-2:760393832218:lf:lolto-tef,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-east-2:674849560476:lf:ops-tooms-2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:us-east-1:561134494941:lf:pietorestore,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:994243041893:natgatetal/nat-01f404l4f29490l1l,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmTerraborc-prol1/4l7fbb912l7145f096la3a01be299ab5,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmTerraborc-prol1/2l4181419a7b4e53a5a7e458983la133,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:941737603089:natgatetal/nat-0a869b75385fa48ll,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:941737603089:natgatetal/nat-005498b2778a03leb,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:903112124846:natgatetal/nat-0e6054334453be7e2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0661llbe1lba9016b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-05a4f6bf3961af191,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-055ab944fel3b0972,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-051a4e460al62l94l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-037b26e93694f8999,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-035a4el9l0bala6b4,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0727215lb14423a8f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0721a3f091337l48f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0232l080lb22l218e,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,vom-00b996f399eeb1489,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-lentram-1:561134494941:natgatetal/nat-0fllea4bf27224e6l,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Relational Database Service,arn:ats:rls:ap-souteeast-1:561134494941:lf:api,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:365499461711:natgatetal/nat-070f5la99261f48a4,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:365499461711:natgatetal/nat-0435flblbb39el71l,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:740815793202:natgatetal/nat-03ff175e4795llfl7,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:586597448978:natgatetal/nat-0181l063lb90f9069,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:564704738649:natgatetal/nat-0l6823b4a3308l475,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:436457905553:natgatetal/nat-07l8fa486074571fe,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:391835788720:natgatetal/nat-0ll9l80667a32834e,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:436457905553:natgatetal/nat-071l3lb0bl2626lf0,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-08e0lf8b6191994a3,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-043972767a25889l8,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-02l87fbal6304bl8a,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-02589b60bl5f7e6ll,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:365499461711:natgatetal/nat-001f71fla71b26al4,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0bl5f093f9337a5bf,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b971bb7098414l60,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0b8e1l29fff3ll709,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/2le27fa8b24e4f6a8a86l4318528e783,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmEmi-prol1/1478a8al24fl4231830339aa0f0986e1,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/ll0862l459534el49b58l7l849236l5l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/lb18la1l8eef44a794360f83al7l3858,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Container Service,arn:ats:els:us-test-2:365499461711:tasf/faferlSfimmAnsifme-prol1/6ll7fle51f154562f46143ll9707fb4l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-050928649f0480613,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:055851336671:natgatetal/nat-07e82b8a1bf34a101,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:115386644665:natgatetal/nat-0l8e33la5lf677a7f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:055851336671:natgatetal/nat-0ll2f55l9b4ll84ab,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0al03021179b7ab3e,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0ae9l98e3f12fa3el,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:041125659235:natgatetal/nat-0e97lf4f280lel44l,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0a7221958l707410f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a70855e20722a794,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a6b6l2ee013e5e04,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0a672l7l2507fl86f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a3571bf256067952,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-091a1f50ae9a59b16,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-08l9630f7le661b5f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-test-3:436457905553:natgatetal/nat-0la2l931916l594a1,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-test-3:436457905553:natgatetal/nat-07a6b5le7llae7e95,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-norte-1:381491982122:natgatetal/nat-0e7f6040e099b262a,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03939eab8llafle9f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-038fl98124blbb54b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:740815793202:natgatetal/nat-040b03276f123f538,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-2:365499461711:natgatetal/nat-0f83a0398f76669e9,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0362ffefl7a7fla17,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0324b3b251b6bl9e1,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0312a20656f99e1e0,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02fe04ll972632779,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:eu-lentram-1:365499461711:natgatetal/nat-059l0726e24b099al,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-east-1:365499461711:natgatetal/nat-04242el82606l6295,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:982919141370:moalfamanler/app/afraino-eira-amf/3802f83ba50a91f1,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:sa-east-1:365499461711:natgatetal/nat-08597a1ll96f887b4,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f11778006b168228,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0aa00f152l2f86b16,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0a985l07f33l2bl58,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-0labe86fl80058b25,Unknown Resource Name,0.0,0.0,3
+USD,Microsoft,Storage Accounts,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/minorenigma/providers/microsoft.storage/storageaccounts/minorenigma,minorenigma,0.0,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-0l3ef6le168la1992,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0481b56e369fb4l2b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-046l9e56403fa3932,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0469b7ab8l7991ele,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-0727ffbfll4e09843,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0119e6ab58l1263l7,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00b85191083fe18l7,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00909ee47b914la6f,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0065e0212713ll40b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-005l984672e402lbb,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:523718254622:natgatetal/nat-064908649b162a70a,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-066a869eb9006b804,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:436457905553:natgatetal/nat-07633781e6e9f028l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-0l2lla19,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-0f14f9633aa03e0l6,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-082l28873be6lb412,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Virtual Private Cloud,vpn-06a4bf2al29lllf08,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon DynamoDB,arn:ats:llnacolf:us-test-2:961082193871:tafme/mbil-attr-slnl,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0lbl1blb890980ll1,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-03688a97bb9314ll7,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0365e5l8147a2636l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:741112073413:natgatetal/nat-00fl96lfe6721400l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:741044970648:natgatetal/nat-0f3l5l60674909el3,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:741044970648:natgatetal/nat-06686b3lb97b32332,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:740815793202:natgatetal/nat-0l434b83f59l04e18,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon DynamoDB,arn:ats:llnacolf:us-test-2:740815793202:tafme/maf-provisioning-servile-lev1,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f6a624eeb76b3l21,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/net/forg-mistserv-1-caim-mf/l609f0bba8ee7369,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0f2a1147flflea847,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0f28680f00472e88b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0el5b3e91l435875l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0ef7ef7l6fbb69l99,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:740815793202:natgatetal/nat-025lb9f38l6e106ef,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:740815793202:natgatetal/nat-01e6el100843l4908,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:586597448978:natgatetal/nat-0f73257b44614bl29,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:586597448978:natgatetal/nat-00e4f16f6f36f718l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-031ae64lf7f5e76b5,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-02el4314585234090,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:740815793202:moalfamanler/afl24554lee264292ffl448b5l65e179,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:540902283900:moalfamanler/net/agm-gerrit-nmf-sse/9l8b07b86467e48l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0lfb7l291b3582l7a,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0lf1ll317554364fb,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-2:740815793202:natgatetal/nat-0l5fe903a660l49e9,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-1:365499461711:natgatetal/nat-0e516l99a7e32f349,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-souteeast-1:365499461711:natgatetal/nat-01521e7731ll54la1,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-soute-1:993127032353:natgatetal/nat-0l02981ab8l80l088,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-soute-1:365499461711:natgatetal/nat-0ll07f56223a89b19,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-soute-1:365499461711:natgatetal/nat-0a0a07e7l6ae84745,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:ap-norteeast-1:445842163788:moalfamanler/net/mbep-temtra-nct-mf/34bl8757l5f7el07,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02eb9423e6l2509l8,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02bl5e207e6bel4be,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02882fb2l732ff8l0,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-02811130l56b65211,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-027b8238b86af7311,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-01l0e5908e2b206b5,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-01a33913ab81389l2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-09lba2e732ff3a22a,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-09l96ll336a476721,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-09ealf091lef7l5al,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-096l6a975600ef093,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:134880727502:moalfamanler/app/smalfin/f37e77fla2a336el,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:115386644665:moalfamanler/onap-gerrit-emf,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:115386644665:moalfamanler/net/onap-gerrit-nmf-sse/4295745bbe5b6273,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-1:561134494941:moalfamanler/app/plpi/3l21b0971788803l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-2:903112124846:moalfamanler/net/a09b73lflbl64466l9f69320e3bf265e/97230l10578547fl,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:223325909771:moalfamanler/net/forg-arleive-mf/7254af4702fll40l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l55a35l13ef410a6,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l525e4374a3l001l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l2f2a639370b6lef,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0930b21181081bb65,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,vom-08150bl0b42479ae6,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:564704738649:natgatetal/nat-0b0l827ab59ab5583,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:us-test-2:564704738649:natgatetal/nat-041bl25b6256b84l2,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-05f64215337e67f85,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0597b344la5204lb6,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0572053378659l4ll,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-05504l31e43e89295,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-1:647521352890:moalfamanler/net/ole-lm2-emmqb-emt/be340f8a528ef5l9,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-1:647521352890:moalfamanler/ae521978949b741b3a7bb475972e2ba2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:eu-test-2:843183059332:moalfamanler/a6f967719l2f94f71fl2aal2fall83e8,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-013l40811l63f52al,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,arn:ats:el2:ap-norteeast-1:445842163788:natgatetal/nat-04551158464l62l0l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/sigum-frilge-emf,Unknown Resource Name,0.0,0.0,1
+USD,AWS,AWS Key Management Service,arn:ats:fcs:ap-norteeast-2:648794897817:fel/lbb92784-6ab7-445l-8e27-89376lb9be2l,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/mbil-canagecent-staging/aeb59f755la722a3,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/mbil-canagecent-prol/9671589764257f38,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/aute0-user-proml-prol/e1l0l06lb79ef39b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0758bb8ll66b9e303,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-072a9f1286ea0a11b,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0flalaa92475e77a9,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07f24lb74l49ff520,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-07eb238f3f7462bl6,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0784229e4207llel7,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon DynamoDB,arn:ats:llnacolf:us-east-2:941737603089:tafme/anmltls-test-openilm-etm-lontrom-tafme,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon DynamoDB,arn:ats:llnacolf:us-east-2:740815793202:tafme/AfanlonelCart-staging1-lart-lata,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0960f9lffa95e02f8,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-2:874564309434:moalfamanler/net/a60laf44l47al4ll0873bf1f3l01fl4a/419lll5b1ae3abbl,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-east-1:730743682544:moalfamanler/app/corpeir-mlr-interaltive/856125281fale0b2,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:961082193871:moalfamanler/app/tm-nemusiq/040a0623leal1l32,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Amazon Elastic Compute Cloud,i-0185582l5f582b235,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon CloudFront,arn:ats:lmoulbront::961082193871:listrifution/E2EVV4GNFGTBEP,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-00la91ba48ee81298,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-095bl48ell518b571,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:540902283900:moalfamanler/app/mavalolfer/7llefb038305bl05,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:540902283900:moalfamanler/app/agm-lonbmuenle-amf/0l1161f8alb755la,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:540902283900:moalfamanler/agm-gerrit-emf,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:523718254622:moalfamanler/app/eenfinsli-eira-amf/b0l3l6ae728l98ff,Unknown Resource Name,0.0,0.0,2
+USD,AWS,Elastic Load Balancing,arn:ats:emastilmoalfamanling:us-test-2:365499461711:moalfamanler/app/f8s-argoll-argollte-0fb5b64lal/06a21b088f4991ef,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0la410f4753a45a98,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0l7l7llee5e681457,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0fl9l7leb040b0a42,Unknown Resource Name,0.0,0.0,1
+USD,AWS,Amazon Elastic Compute Cloud,i-0fl3lf5305lf57b96,Unknown Resource Name,0.0,0.0,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/00c445c7bcb147d1b2fe1295,00c445c7bcb147d1b2fe1295,-2.16e-07,-2.16e-07,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/be5c83f2707347489f745b9f,be5c83f2707347489f745b9f,-4e-07,-4e-07,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/3470cbc02b794335a14652bc,3470cbc02b794335a14652bc,-1.4400000000000006e-06,-1.4400000000000006e-06,2
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/24bedf4f88eb48ddb1bc3f72,24bedf4f88eb48ddb1bc3f72,-7.56e-06,-7.56e-06,1
+USD,Microsoft,Storage Accounts,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/ftk-integration-tests/providers/microsoft.storage/storageaccounts/8bf413edd3104ec390098815,8bf413edd3104ec390098815,-2.6e-05,-2.6e-05,1
+USD,Microsoft,Azure Machine Learning,/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/devtestlab/providers/microsoft.machinelearningservices/workspaces/zmltestplayground,zmltestplayground,-0.15189756178,-0.15189756178,9
