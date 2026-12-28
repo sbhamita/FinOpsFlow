@@ -59,3 +59,45 @@ SELECT
 FROM cloud_billing
 
 GROUP BY BillingCurrency;
+
+
+-- =====================================================
+-- QUERY 2: CLOUD PROVIDER COST CONTRIBUTION
+-- =====================================================
+
+SELECT
+    cb1.BillingCurrency,
+
+    cb1.ProviderName,
+
+    COUNT(*) AS Total_Records,
+
+    ROUND(SUM(cb1.BilledCost), 4)
+        AS Total_Billed_Cost,
+
+    ROUND(SUM(cb1.EffectiveCost), 4)
+        AS Total_Effective_Cost,
+
+    ROUND(
+        SUM(cb1.BilledCost) * 100.0 /
+        NULLIF(
+            (
+                SELECT SUM(cb2.BilledCost)
+                FROM cloud_billing cb2
+                WHERE cb2.BillingCurrency =
+                      cb1.BillingCurrency
+            ),
+            0
+        ),
+        4
+    ) AS Cost_Contribution_Percentage
+
+FROM cloud_billing cb1
+
+GROUP BY
+    cb1.BillingCurrency,
+    cb1.ProviderName
+
+ORDER BY
+    cb1.BillingCurrency,
+    Total_Billed_Cost DESC;
