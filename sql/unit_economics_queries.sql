@@ -360,3 +360,41 @@ ORDER BY
 LIMIT 10;
 
 
+-- =====================================================
+-- QUERY 9: RETAIL COUNTRY-LEVEL UNIT ECONOMICS
+-- =====================================================
+
+SELECT
+
+    Country,
+
+    COUNT(*) AS Total_Sales_Records,
+
+    COUNT(DISTINCT InvoiceNo)
+        AS Total_Invoices,
+
+    COUNT(DISTINCT CustomerID)
+        AS Identified_Customers,
+
+    SUM(Quantity)
+        AS Total_Quantity_Sold,
+
+    ROUND(SUM(LineRevenue), 2)
+        AS Total_Revenue_GBP,
+
+    ROUND(
+        SUM(LineRevenue) /
+        NULLIF(COUNT(DISTINCT InvoiceNo), 0),
+        2
+    ) AS Average_Order_Value_GBP
+
+FROM retail_transactions
+
+WHERE IsValidPositiveSale = 1
+
+GROUP BY Country
+
+ORDER BY Total_Revenue_GBP DESC
+
+LIMIT 10;
+
