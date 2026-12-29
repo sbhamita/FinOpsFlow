@@ -275,3 +275,45 @@ SELECT
 FROM retail_transactions
 
 WHERE IsValidPositiveSale = 1;
+
+
+
+-- =====================================================
+-- QUERY 7: RETAIL PRODUCT-LEVEL UNIT ECONOMICS
+-- =====================================================
+
+SELECT
+
+    StockCode,
+
+    Description,
+
+    COUNT(*) AS Total_Sales_Records,
+
+    SUM(Quantity) AS Total_Quantity_Sold,
+
+    COUNT(DISTINCT InvoiceNo)
+        AS Total_Invoices,
+
+    ROUND(SUM(LineRevenue), 2)
+        AS Total_Product_Revenue_GBP,
+
+    ROUND(
+        SUM(LineRevenue) /
+        NULLIF(SUM(Quantity), 0),
+        2
+    ) AS Average_Selling_Price_GBP
+
+FROM retail_transactions
+
+WHERE
+    IsValidPositiveSale = 1
+
+GROUP BY
+    StockCode,
+    Description
+
+ORDER BY
+    Total_Product_Revenue_GBP DESC
+
+LIMIT 10;
