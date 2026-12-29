@@ -434,3 +434,121 @@ GROUP BY
 
 ORDER BY
     Sales_Month ASC;
+
+
+-- =====================================================
+-- QUERY 11: RETAIL RETURNS AND CANCELLATIONS
+-- =====================================================
+
+SELECT
+
+    -- Return information
+    (
+        SELECT COUNT(*)
+        FROM retail_transactions
+        WHERE IsReturn = 1
+          AND IsCancelled = 0
+    ) AS Return_Records,
+
+    (
+        SELECT ABS(COALESCE(SUM(Quantity), 0))
+        FROM retail_transactions
+        WHERE IsReturn = 1
+          AND IsCancelled = 0
+    ) AS Returned_Quantity,
+
+    -- Check whether return monetary values are available
+    (
+        SELECT COUNT(*)
+        FROM retail_transactions
+        WHERE IsReturn = 1
+          AND IsCancelled = 0
+          AND UnitPrice <> 0
+    ) AS Return_Records_With_Nonzero_UnitPrice,
+
+    CASE
+        WHEN (
+            SELECT COUNT(*)
+            FROM retail_transactions
+            WHERE IsReturn = 1
+              AND IsCancelled = 0
+              AND UnitPrice <> 0
+        ) = 0
+        THEN NULL
+        ELSE (
+            SELECT ABS(SUM(LineRevenue))
+            FROM retail_transactions
+            WHERE IsReturn = 1
+              AND IsCancelled = 0
+        )
+    END AS Returned_Revenue_Value_GBP,
+
+    -- Return record incidence
+    ROUND(
+        (
+            SELECT COUNT(*)
+            FROM retail_transactions
+            WHERE IsReturn = 1
+              AND IsCancelled = 0
+        ) * 100.0 /
+        NULLIF(
+            (
+                SELECT COUNT(*)
+                FROM retail_transactions
+                WHERE IsValidPositiveSale = 1
+            ), 0
+        ),
+        2
+    ) AS Return_Record_Incidence_Percentage,
+
+    -- Quantity-based return rate
+    ROUND(
+        (
+            SELECT ABS(SUM(Quantity))
+            FROM retail_transactions
+            WHERE IsReturn = 1
+              AND IsCancelled = 0
+        ) * 100.0 /
+        NULLIF(
+            (
+                SELECT SUM(Quantity)
+                FROM retail_transactions
+                WHERE IsValidPositiveSale = 1
+            ), 0
+        ),
+        2
+    ) AS Quantity_Return_Rate_Percentage,
+
+    -- Cancellation information
+    (
+        SELECT COUNT(*)
+        FROM retail_transactions
+        WHERE IsCancelled = 1
+    ) AS Cancelled_Records,
+
+    (
+        SELECT COUNT(DISTINCT InvoiceNo)
+        FROM retail_transactions
+        WHERE IsCancelled = 1
+    ) AS Cancelled_Invoices,
+
+    (
+        SELECT COUNT(DISTINCT InvoiceNo)
+        FROM retail_transactions
+    ) AS Total_Distinct_Invoices,
+
+    -- Cancellation rate
+    ROUND(
+        (
+            SELECT COUNT(DISTINCT InvoiceNo)
+            FROM retail_transactions
+            WHERE IsCancelled = 1
+        ) * 100.0 /
+        NULLIF(
+            (
+                SELECT COUNT(DISTINCT InvoiceNo)
+                FROM retail_transactions
+            ), 0
+        ),
+        2
+    ) AS Cancellation_Rate_Percentage;
