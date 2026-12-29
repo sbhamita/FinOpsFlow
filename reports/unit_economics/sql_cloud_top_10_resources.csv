@@ -1,0 +1,11 @@
+BillingCurrency,ProviderName,ServiceName,ResourceId,Resource_Name,Total_Records,Total_Billed_Cost,Total_Effective_Cost
+USD,AWS,Amazon Elastic Compute Cloud,i-021f2ebl49063f9l1,Unknown Resource Name,1,2.0000,2.0000
+USD,AWS,Amazon Elastic Compute Cloud,i-006flle71l19b488a,Unknown Resource Name,1,1.6240,2.0000
+USD,AWS,Amazon Elastic Compute Cloud,i-06fal80lf5517049b,Unknown Resource Name,1,1.6240,2.0000
+USD,AWS,Amazon Elastic Compute Cloud,i-0l6bb5al993lfa983,Unknown Resource Name,1,1.6240,2.0000
+USD,AWS,Amazon Elastic Compute Cloud,i-0al7231266lfle0f2,Unknown Resource Name,1,1.6240,2.0000
+USD,AWS,Amazon Elastic Compute Cloud,i-0834le5b437l856a8,Unknown Resource Name,1,1.6240,2.0000
+USD,Microsoft,Azure Kubernetes Service,/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/analyticsengine/providers/microsoft.containerservice/managedclusters/analyticsengine,AnalyticsEngine,1,1.5809,1.5809
+USD,AWS,Amazon Elastic Compute Cloud,i-0b3b3095474a3772a,Unknown Resource Name,1,1.1400,1.0000
+USD,AWS,Amazon Elastic Compute Cloud,i-02619lael51119a85,Unknown Resource Name,1,1.1106,1.0000
+USD,AWS,Amazon Elastic Compute Cloud,i-035fel2la90287a83,Unknown Resource Name,1,0.7828,1.0000

@@ -1,0 +1,11 @@
+BillingCurrency,ProviderName,ServiceName,Total_Records,Total_Billed_Cost,Total_Effective_Cost,Average_Billed_Cost_Per_Record
+USD,AWS,Amazon Elastic Compute Cloud,554,16.0417,13.0000,0.0290
+USD,Microsoft,Azure Kubernetes Service,1,1.5809,1.5809,1.5809
+USD,AWS,Amazon Relational Database Service,13,0.7532,0.0000,0.0579
+USD,Oracle,COMPUTE,5,0.5360,0.0000,0.1072
+USD,Microsoft,Azure DB for MySQL,1,0.3710,0.3710,0.3710
+USD,AWS,Red Hat OpenShift Service on AWS,1,0.3420,0.0000,0.3420
+USD,AWS,Elastic Load Balancing,97,0.3137,0.0000,0.0032
+USD,AWS,AmazonCloudWatch,63,0.2202,0.0000,0.0035
+USD,Microsoft,Virtual Machines,1,0.1757,0.1757,0.1757
+USD,AWS,Amazon Virtual Private Cloud,57,0.1655,0.0000,0.0029

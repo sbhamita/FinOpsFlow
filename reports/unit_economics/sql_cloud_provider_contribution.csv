@@ -1,0 +1,4 @@
+BillingCurrency,ProviderName,Total_Records,Total_Billed_Cost,Total_Effective_Cost,Cost_Contribution_Percentage
+USD,AWS,942,18.0066,13.0000,87.7507
+USD,Microsoft,51,1.9765,1.9765,9.6320
+USD,Oracle,7,0.5371,0.0000,2.6173

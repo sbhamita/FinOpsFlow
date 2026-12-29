@@ -391,3 +391,60 @@ queries = {
 
 print("\nTotal SQL queries currently defined:", len(queries))
 
+
+# ==========================================================
+# STEP 6: CONNECT TO MYSQL AND EXECUTE SQL QUERIES
+# ==========================================================
+
+print("\nConnecting to MySQL database...")
+
+connection = create_connection()
+
+if connection is None:
+    print("Database connection failed. Queries were not executed.")
+    raise SystemExit(1)
+
+cursor = None
+
+try:
+    cursor = connection.cursor(dictionary=True)
+
+    # Execute all queries one by one
+    for query_name, sql_query in queries.items():
+
+        print("\n" + "=" * 60)
+        print("Running query:", query_name)
+        print("=" * 60)
+
+        cursor.execute(sql_query)
+
+        # Fetch SQL results
+        rows = cursor.fetchall()
+
+        # Convert results into a Pandas DataFrame
+        df = pd.DataFrame(rows)
+
+        # Define CSV output path
+        output_file = REPORT_DIR / f"{query_name}.csv"
+
+        # Export results to CSV
+        df.to_csv(output_file, index=False)
+
+        print("\nQuery Results:")
+        print(df.to_string(index=False))
+
+        print("\nReport saved:", output_file)
+
+    print("\nAll SQL unit economics queries executed successfully!")
+
+except Exception as e:
+    print("\nSQL execution failed:", e)
+    raise
+
+finally:
+    if cursor is not None:
+        cursor.close()
+
+    connection.close()
+
+    print("\nMySQL connection closed.")

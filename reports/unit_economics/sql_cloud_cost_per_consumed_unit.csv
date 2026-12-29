@@ -1,0 +1,68 @@
+BillingCurrency,ProviderName,ServiceName,ConsumedUnit,Total_Records,Total_Consumed_Quantity,Total_Billed_Cost,Cost_Per_Consumed_Unit
+USD,AWS,Amazon Elastic Compute Cloud,GiB/Second-Months,1,0.0008,0.0413,48.742400
+USD,Microsoft,Virtual Machines,Units/Month,1,0.0333,0.1757,5.270000
+USD,AWS,AWS WAF,Months,1,0.0014,0.0069,5.000000
+USD,AWS,AWS Key Management Service,Keys,3,0.0042,0.0042,1.000000
+USD,AWS,AmazonCloudWatch,GB,7,0.2699,0.1698,0.628843
+USD,AWS,Amazon Elastic Compute Cloud,Hours,37,34.5233,17.5796,0.509210
+USD,AWS,Red Hat OpenShift Service on AWS,Hours,1,1.0000,0.3420,0.342000
+USD,Microsoft,Azure DB for MySQL,GB/Month,1,3.2258,0.3710,0.115000
+USD,AWS,Amazon Relational Database Service,GB-Months,1,0.0930,0.0093,0.100000
+USD,AWS,Amazon Relational Database Service,vCPU-Hours,2,6.0000,0.6000,0.100000
+USD,AWS,AmazonCloudWatch,Alarms,2,0.0458,0.0046,0.100000
+USD,AWS,Amazon EC2 Container Registry (ECR),GB-Months,5,0.0029,0.0003,0.100000
+USD,AWS,Amazon Elastic Container Service for Kubernetes,Hours,1,1.0000,0.1000,0.100000
+USD,Microsoft,Virtual Machine Scale Sets,GB,1,0.0000,0.0000,0.086999
+USD,AWS,AWS Step Functions,GB,3,0.0000,0.0000,0.085682
+USD,AWS,Amazon API Gateway,GB,1,0.0002,0.0000,0.085000
+USD,AWS,Amazon CloudFront,GB,5,0.1432,0.0122,0.084961
+USD,AWS,Elastic Load Balancing,GB,82,0.9420,0.0675,0.071635
+USD,AWS,Amazon Elastic Compute Cloud,GB-Months,113,10.3457,0.7372,0.071253
+USD,AWS,AWS Lambda,GB,3,0.0000,0.0000,0.065719
+USD,AWS,Amazon Simple Notification Service,GB,2,0.0000,0.0000,0.061387
+USD,AWS,Amazon Relational Database Service,ACU-Hours,1,2.0000,0.1200,0.060000
+USD,AWS,Amazon Relational Database Service,GB,7,0.0000,0.0000,0.038653
+USD,Microsoft,Azure Machine Learning,GB,2,0.0000,0.0000,0.036684
+USD,AWS,AmazonCloudWatch,GB-Months,41,0.0003,0.0000,0.030001
+USD,AWS,Amazon Elastic File System,GB,1,0.0525,0.0016,0.030000
+USD,Oracle,COMPUTE,OCPU Hours,1,8.0000,0.2400,0.030000
+USD,AWS,Elastic Load Balancing,Hours,10,10.0000,0.2400,0.024000
+USD,AWS,Amazon Relational Database Service,Hours,1,1.0000,0.0230,0.023000
+USD,AWS,Amazon Simple Storage Service,GB-Months,2,0.0274,0.0006,0.023000
+USD,AWS,Amazon Elastic File System,GB-Months,1,0.3986,0.0080,0.020000
+USD,Microsoft,Storage Accounts,GB/Month,4,0.0332,0.0006,0.019450
+USD,AWS,Amazon Elastic Container Service,Hours,12,1.8877,0.0204,0.010832
+USD,Oracle,COMPUTE,OCPU Per Hour,1,8.0000,0.0800,0.010000
+USD,Microsoft,Azure Kubernetes Service,Units/Hour,1,168.0000,1.5809,0.009410
+USD,AWS,Elastic Load Balancing,LCU-Hours,5,1.0337,0.0062,0.006005
+USD,AWS,Amazon Simple Storage Service,GB,23,0.1373,0.0007,0.005116
+USD,AWS,Amazon Virtual Private Cloud,Hours,42,33.1081,0.1655,0.005000
+USD,Microsoft,Azure Machine Learning,Hours,2,2.0000,0.0100,0.005000
+USD,Microsoft,Storage Accounts,Units,27,0.0866,0.0003,0.003596
+USD,AWS,Amazon Elastic Compute Cloud,GB,386,83.1077,0.2973,0.003577
+USD,AWS,Amazon Virtual Private Cloud,GB,15,0.0000,0.0000,0.002978
+USD,Oracle,BLOCK_STORAGE,GB Months,1,0.6317,0.0011,0.001700
+USD,Oracle,COMPUTE,Gigabyte Per Hour,1,128.0000,0.1920,0.001500
+USD,Oracle,COMPUTE,GB Hours,2,16.0000,0.0240,0.001500
+USD,AWS,AWS Security Hub,Security Checks,1,2.0000,0.0020,0.001000
+USD,AWS,Amazon DynamoDB,WriteCapacityUnit-Hours,2,6.0000,0.0033,0.000542
+USD,AWS,Amazon Elastic Container Service,GB,28,0.1259,0.0000,0.000289
+USD,AWS,Amazon CloudFront,Lambda-GB-Seconds,1,6.7631,0.0003,0.000050
+USD,AWS,AWS Step Functions,StateTransitions,1,1.0000,0.0000,0.000025
+USD,AWS,AWS Lambda,Seconds,3,530.9839,0.0088,0.000017
+USD,AWS,AmazonCloudWatch,Metrics,6,3486.0319,0.0444,0.000013
+USD,AWS,AWS Lambda,Lambda-GB-Seconds,1,7.6780,0.0001,0.000010
+USD,AWS,AmazonCloudWatch,Requests,7,141.0000,0.0014,0.000010
+USD,AWS,AWS Systems Manager,API Requests,8,8.0000,0.0000,0.000005
+USD,AWS,Amazon DynamoDB,WriteRequestUnits,1,145.0000,0.0002,0.000001
+USD,AWS,Amazon Simple Storage Service,Requests,11,769.0000,0.0005,0.000001
+USD,AWS,Amazon Simple Queue Service,Requests,14,212.0000,0.0001,0.000000
+USD,AWS,Amazon Simple Notification Service,Requests,2,8.0000,0.0000,0.000000
+USD,AWS,Amazon DynamoDB,GB-Months,3,0.0000,0.0000,0.000000
+USD,AWS,AWS Lambda,Requests,2,61.0000,0.0000,0.000000
+USD,AWS,Amazon CloudFront,Requests,5,56.0000,0.0000,0.000000
+USD,AWS,Amazon Route 53,Queries,1,34.0000,0.0000,0.000000
+USD,AWS,Amazon Relational Database Service,IOs,1,4651.0000,0.0009,0.000000
+USD,AWS,Amazon DynamoDB,ReadRequestUnits,1,17.0000,0.0000,0.000000
+USD,AWS,AWS CloudTrail,Events,8,2775.0000,0.0000,0.000000
+USD,AWS,AWS Key Management Service,Requests,1,1.0000,0.0000,0.000000
