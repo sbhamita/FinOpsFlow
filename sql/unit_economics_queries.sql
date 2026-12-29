@@ -226,3 +226,52 @@ ORDER BY
     Total_Billed_Cost DESC
 
 LIMIT 10;
+
+
+
+-- =====================================================
+-- QUERY 6: OVERALL RETAIL UNIT ECONOMICS
+-- =====================================================
+
+SELECT
+
+    COUNT(*) AS Total_Sales_Records,
+
+    ROUND(SUM(LineRevenue), 2)
+        AS Total_Sales_Revenue_GBP,
+
+    SUM(Quantity) AS Total_Quantity_Sold,
+
+    COUNT(DISTINCT InvoiceNo)
+        AS Total_Sales_Invoices,
+
+    COUNT(DISTINCT CustomerID)
+        AS Identified_Customers,
+
+    ROUND(
+        SUM(LineRevenue) /
+        NULLIF(COUNT(DISTINCT InvoiceNo), 0),
+        2
+    ) AS Average_Order_Value_GBP,
+
+    ROUND(
+        SUM(LineRevenue) /
+        NULLIF(SUM(Quantity), 0),
+        2
+    ) AS Average_Selling_Price_GBP,
+
+    ROUND(
+        SUM(
+            CASE
+                WHEN CustomerID IS NOT NULL
+                THEN LineRevenue
+                ELSE 0
+            END
+        ) /
+        NULLIF(COUNT(DISTINCT CustomerID), 0),
+        2
+    ) AS Average_Revenue_Per_Customer_GBP
+
+FROM retail_transactions
+
+WHERE IsValidPositiveSale = 1;
