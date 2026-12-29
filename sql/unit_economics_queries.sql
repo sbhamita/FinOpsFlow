@@ -398,3 +398,39 @@ ORDER BY Total_Revenue_GBP DESC
 
 LIMIT 10;
 
+
+-- =====================================================
+-- QUERY 10: MONTHLY RETAIL UNIT ECONOMICS
+-- =====================================================
+
+SELECT
+
+    DATE_FORMAT(InvoiceDate, '%Y-%m')
+        AS Sales_Month,
+
+    COUNT(*) AS Total_Sales_Records,
+
+    COUNT(DISTINCT InvoiceNo)
+        AS Total_Invoices,
+
+    SUM(Quantity)
+        AS Total_Quantity_Sold,
+
+    ROUND(SUM(LineRevenue), 2)
+        AS Monthly_Revenue_GBP,
+
+    ROUND(
+        SUM(LineRevenue) /
+        NULLIF(COUNT(DISTINCT InvoiceNo), 0),
+        2
+    ) AS Average_Order_Value_GBP
+
+FROM retail_transactions
+
+WHERE IsValidPositiveSale = 1
+
+GROUP BY
+    DATE_FORMAT(InvoiceDate, '%Y-%m')
+
+ORDER BY
+    Sales_Month ASC;
