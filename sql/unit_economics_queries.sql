@@ -317,3 +317,46 @@ ORDER BY
     Total_Product_Revenue_GBP DESC
 
 LIMIT 10;
+
+
+-- =====================================================
+-- QUERY 8: RETAIL CUSTOMER-LEVEL UNIT ECONOMICS
+-- =====================================================
+
+SELECT
+
+    CustomerID,
+
+    COUNT(*) AS Total_Sales_Records,
+
+    COUNT(DISTINCT InvoiceNo)
+        AS Total_Invoices,
+
+    SUM(Quantity)
+        AS Total_Quantity_Purchased,
+
+    ROUND(SUM(LineRevenue), 2)
+        AS Total_Customer_Revenue_GBP,
+
+    ROUND(
+        SUM(LineRevenue) /
+        NULLIF(COUNT(DISTINCT InvoiceNo), 0),
+        2
+    ) AS Average_Order_Value_GBP
+
+FROM retail_transactions
+
+WHERE
+    IsValidPositiveSale = 1
+    AND CustomerID IS NOT NULL
+    AND TRIM(CustomerID) <> ''
+
+GROUP BY
+    CustomerID
+
+ORDER BY
+    Total_Customer_Revenue_GBP DESC
+
+LIMIT 10;
+
+
