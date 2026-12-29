@@ -180,3 +180,49 @@ GROUP BY
 
 ORDER BY
     Cost_Per_Consumed_Unit DESC;
+
+
+
+-- =====================================================
+-- QUERY 5: CLOUD RESOURCE-LEVEL COST ANALYSIS
+-- =====================================================
+
+SELECT
+    BillingCurrency,
+
+    ProviderName,
+
+    ServiceName,
+
+    ResourceId,
+
+    COALESCE(
+        NULLIF(ResourceName, ''),
+        'Unknown Resource Name'
+    ) AS Resource_Name,
+
+    COUNT(*) AS Total_Records,
+
+    ROUND(SUM(BilledCost), 4)
+        AS Total_Billed_Cost,
+
+    ROUND(SUM(EffectiveCost), 4)
+        AS Total_Effective_Cost
+
+FROM cloud_billing
+
+WHERE
+    ResourceId IS NOT NULL
+    AND TRIM(ResourceId) <> ''
+
+GROUP BY
+    BillingCurrency,
+    ProviderName,
+    ServiceName,
+    ResourceId,
+    ResourceName
+
+ORDER BY
+    Total_Billed_Cost DESC
+
+LIMIT 10;
