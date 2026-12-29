@@ -138,3 +138,45 @@ ORDER BY
 
 LIMIT 10;
 
+
+-- =====================================================
+-- QUERY 4: CLOUD COST PER CONSUMED UNIT
+-- =====================================================
+
+SELECT
+    BillingCurrency,
+
+    ProviderName,
+
+    ServiceName,
+
+    ConsumedUnit,
+
+    COUNT(*) AS Total_Records,
+
+    ROUND(SUM(ConsumedQuantity), 4)
+        AS Total_Consumed_Quantity,
+
+    ROUND(SUM(BilledCost), 4)
+        AS Total_Billed_Cost,
+
+    ROUND(
+        SUM(BilledCost) / NULLIF(SUM(ConsumedQuantity), 0),
+        6
+    ) AS Cost_Per_Consumed_Unit
+
+FROM cloud_billing
+
+WHERE
+    ConsumedQuantity IS NOT NULL
+    AND ConsumedQuantity > 0
+    AND ConsumedUnit IS NOT NULL
+
+GROUP BY
+    BillingCurrency,
+    ProviderName,
+    ServiceName,
+    ConsumedUnit
+
+ORDER BY
+    Cost_Per_Consumed_Unit DESC;
