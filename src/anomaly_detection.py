@@ -146,3 +146,103 @@ zero_cost_df.to_csv(
 print("\nPrepared datasets saved successfully.")
 
 print("\n========== STEP 2 COMPLETED ==========")
+
+
+# ============================================================
+# PHASE 6 - STEP 3: IQR ANOMALY DETECTION
+# ============================================================
+
+print("\n========== IQR ANOMALY DETECTION ==========")
+
+# ------------------------------------------------------------
+# 1. CALCULATE QUARTILES
+# ------------------------------------------------------------
+
+Q1 = positive_cost_df["BilledCost"].quantile(0.25)
+
+Q3 = positive_cost_df["BilledCost"].quantile(0.75)
+
+# ------------------------------------------------------------
+# 2. CALCULATE INTERQUARTILE RANGE
+# ------------------------------------------------------------
+
+IQR = Q3 - Q1
+
+# ------------------------------------------------------------
+# 3. CALCULATE UPPER ANOMALY BOUNDARY
+# ------------------------------------------------------------
+
+upper_bound = Q3 + (1.5 * IQR)
+
+# ------------------------------------------------------------
+# 4. IDENTIFY POTENTIAL HIGH-SPENDING ANOMALIES
+# ------------------------------------------------------------
+
+positive_cost_df["IQR_Upper_Anomaly"] = (
+    positive_cost_df["BilledCost"] > upper_bound
+)
+
+# ------------------------------------------------------------
+# 5. EXTRACT ANOMALY RECORDS
+# ------------------------------------------------------------
+
+iqr_anomalies = positive_cost_df[
+    positive_cost_df["IQR_Upper_Anomaly"]
+].copy()
+
+# ------------------------------------------------------------
+# 6. DISPLAY RESULTS
+# ------------------------------------------------------------
+
+print("First Quartile (Q1):", round(Q1, 6))
+
+print("Third Quartile (Q3):", round(Q3, 6))
+
+print("Interquartile Range (IQR):", round(IQR, 6))
+
+print("Upper Anomaly Boundary:", round(upper_bound, 6))
+
+print("\nTotal Positive Cost Records:", len(positive_cost_df))
+
+print("Potential IQR Anomalies:", len(iqr_anomalies))
+
+print("\nPotential Anomaly Records:")
+
+if not iqr_anomalies.empty:
+
+    display_columns = [
+        "RecordID",
+        "ProviderName",
+        "ServiceName",
+        "BilledCost",
+        "EffectiveCost",
+        "RegionName",
+        "ResourceId",
+        "IQR_Upper_Anomaly"
+    ]
+
+    print(
+        iqr_anomalies[display_columns].to_string(index=False)
+    )
+
+else:
+
+    print("No potential high-spending anomalies detected.")
+
+# ------------------------------------------------------------
+# 7. SAVE IQR RESULTS
+# ------------------------------------------------------------
+
+positive_cost_df.to_csv(
+    REPORT_DIR / "positive_cost_iqr_results.csv",
+    index=False
+)
+
+iqr_anomalies.to_csv(
+    REPORT_DIR / "iqr_anomaly_records.csv",
+    index=False
+)
+
+print("\nIQR results saved successfully.")
+
+print("\n========== IQR DETECTION COMPLETED ==========")
